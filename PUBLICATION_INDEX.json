@@ -1,0 +1,29 @@
+{
+  "edition": "1.0",
+  "tag": "v1.0",
+  "articles": [
+    {
+      "id": "INTEGRAL",
+      "title": "Integral triangle decompositions in dense simplicial complexes",
+      "doi": "10.5281/zenodo.24611003",
+      "edition": "1.0",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "path": "preprints/INTEGRAL"
+    },
+    {
+      "id": "ENTROPY",
+      "title": "Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes",
+      "doi": "10.5281/zenodo.24611007",
+      "edition": "1.0",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "path": "preprints/ENTROPY"
+    }
+  ],
+  "shared_formalization": "preprints/INTEGRAL/05_formalization/dense-triangle-lean-v1.0.zip"
+}

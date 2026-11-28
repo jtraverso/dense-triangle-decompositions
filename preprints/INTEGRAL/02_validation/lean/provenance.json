@@ -1,0 +1,26 @@
+{
+  "main_build_run": "46097693326",
+  "verification_workflow_commit": "adc66216f698740f84f66606a5e037c87345dda1",
+  "baseline_archive_sha256": "d674f1a03dae5b37d6e84db8fb5d081d41345b67e8eb3baac43bad47ab4c661a",
+  "byte_identical_main_files": 645,
+  "lean_files": 635,
+  "root": "DenseTrianglePapers",
+  "baseline_jobs": 9594,
+  "main_build_status": "PASS",
+  "release_action": "compared source bytes; used archived Lean checks",
+  "extension_job": "140933788736",
+  "extension_replay_run": "46130316124",
+  "extension_modules": {
+    "PrescribedPacking": 3,
+    "ExtensionLemmas": 8,
+    "FaceAvoidance": 3,
+    "FixedPacking": 4,
+    "RootedStar": 2,
+    "ParityAfterPrescription": 4
+  },
+  "extension_replay_status": "PASS",
+  "historical_baseline_job": "140933789044",
+  "historical_504_replay": "INCOMPLETE_RUNNER_DISK_FULL",
+  "small_support": "separate stored declaration report in research/fixed-packing/support-audit.txt",
+  "source_zip_sha256": "4f84017c54f4983b810acf243a4eba8f42316d6e604e5a06fa7e7b8aff7dd0e9"
+}

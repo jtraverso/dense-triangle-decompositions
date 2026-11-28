@@ -1,0 +1,30 @@
+{
+  "3": {
+    "length": 3,
+    "private_edges": 315,
+    "auxiliary_vertices": 103,
+    "off_triangles": 105,
+    "on_triangles": 106
+  },
+  "6": {
+    "length": 6,
+    "private_edges": 630,
+    "auxiliary_vertices": 205,
+    "off_triangles": 210,
+    "on_triangles": 212
+  },
+  "9": {
+    "length": 9,
+    "private_edges": 945,
+    "auxiliary_vertices": 307,
+    "off_triangles": 315,
+    "on_triangles": 318
+  },
+  "12": {
+    "length": 12,
+    "private_edges": 1260,
+    "auxiliary_vertices": 409,
+    "off_triangles": 420,
+    "on_triangles": 424
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS_INTERNAL_RELEASE_AUDIT",
+  "version": "1.0",
+  "date": "2026-11-28",
+  "scope": "Joint edition of Papers A and B and one companion, English and Spanish.",
+  "checks": {
+    "finite_gadget": "PASS",
+    "source_inputs": "PASS",
+    "editorial_and_bilingual_math": "PASS",
+    "pdf_inspection": "PASS",
+    "archived_main_source_identity": "PASS",
+    "extension_source_identity": "PASS"
+  },
+  "pages_inspected": 68,
+  "freeze_sha256": "4f84017c54f4983b810acf243a4eba8f42316d6e604e5a06fa7e7b8aff7dd0e9",
+  "main_build_evidence": "archived clean build",
+  "freeze_rebuilt": false,
+  "historical_504_replay": "INCOMPLETE_RUNNER_DISK_FULL",
+  "open_internal_findings": 0,
+  "records": {
+    "ENTROPY_RELEASE_AUDIT.json": "4eb53fe0866033955ccdf62e6175639353baffce585baaea67506e0e9c14feb2",
+    "INTEGRAL_RELEASE_AUDIT.json": "59a7d4e1501c042ddbb62b4b8f6a53382ba6307d25886c9ff2fa123b7b2e281a"
+  }
+}

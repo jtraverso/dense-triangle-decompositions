@@ -1,0 +1,26 @@
+{
+  "status": "PASS_INTERNAL_RELEASE_AUDIT",
+  "paper": "ENTROPY",
+  "version": "1.0",
+  "date": "2026-11-28",
+  "scope": "Internal review of the stated mathematics, literature inputs, editorial changes, PDF pages and archived source identity. See the companion for written consequences.",
+  "checks": {
+    "PROOF_REVIEW.md": "PASS",
+    "LITERATURE_REVIEW.md": "PASS",
+    "EDITORIAL_REVIEW.md": "PASS",
+    "TYPESETTING.json": "PASS",
+    "SEMANTIC_DIFF.json": "PASS",
+    "ZENODO_RESERVATION.json": "PASS"
+  },
+  "pages_inspected": 27,
+  "open_internal_findings": 0,
+  "records": {
+    "PROOF_REVIEW.md": "84688e6791458908589daded28b8e02366d93abbb9584b5f614ae898921e12cf",
+    "LITERATURE_REVIEW.md": "44d2ebf8eef233a7225ee898897348f5d36d3c281ff5993694938ba850c41778",
+    "EDITORIAL_REVIEW.md": "4ab5b942e71add07a7d1a31ab8c452541542a73da9d9c19b403903d82010e4af",
+    "TYPESETTING.json": "8d2c01f5ff833fd12a32055671a593d22a87befd7ea13b67c7e65e78389a9f30",
+    "SEMANTIC_DIFF.json": "9da164a98469e6cf03d5422ebab62cb9d2bcb3597700f6e757ccf2deb8d5c7b1",
+    "ZENODO_RESERVATION.json": "2be7b33f4b67202dd7d4d7b6fa64c64f8f0048d03dc4af8aed33bca7fd381100"
+  },
+  "freeze_sha256": "4f84017c54f4983b810acf243a4eba8f42316d6e604e5a06fa7e7b8aff7dd0e9"
+}

@@ -1,0 +1,12 @@
+{
+  "integral": {
+    "identical_ordered_display_formulas": 30,
+    "identical_inline_math_multiset": 809,
+    "comparison": "Translates two prose labels inside math; compares all mathematical tokens."
+  },
+  "companion": {
+    "identical_ordered_display_formulas": 0,
+    "identical_inline_math_multiset": 9,
+    "comparison": "Translates two prose labels inside math; compares all mathematical tokens."
+  }
+}

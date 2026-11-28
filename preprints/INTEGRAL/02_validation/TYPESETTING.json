@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "inspection": "All pages rendered with Poppler. Page contact sheets inspected for material outside the type area, figure placement and table width. Compiler logs checked for overfull boxes, missing characters, errors and undefined references.",
+  "editions": {
+    "integral_en": {
+      "pages": 15,
+      "figures_on_pages": [
+        5,
+        9
+      ],
+      "pdf_sha256": "e9847c48973b5e2f74c54c3d121455a0d43978654f077dca3a62393871392fae",
+      "overfull_boxes": 0,
+      "missing_characters": 0
+    },
+    "integral_es": {
+      "pages": 16,
+      "figures_on_pages": [
+        6,
+        9
+      ],
+      "pdf_sha256": "94b749e7947d9a7146d723be3a3b658cc7533fa96e7eda540dcdc451cdda2c5d",
+      "overfull_boxes": 0,
+      "missing_characters": 0
+    },
+    "companion_en": {
+      "pages": 5,
+      "figures_on_pages": [],
+      "pdf_sha256": "fee3ae8116044c88cf79997f0a6489d86b93f2ac393d54dd7836f0dec28dbce6",
+      "overfull_boxes": 0,
+      "missing_characters": 0
+    },
+    "companion_es": {
+      "pages": 5,
+      "figures_on_pages": [],
+      "pdf_sha256": "cedc19d1ef7066c3363a47e20d8aa23006208cbe3ecd7e8e8451a58069303de3",
+      "overfull_boxes": 0,
+      "missing_characters": 0
+    }
+  }
+}

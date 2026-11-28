@@ -1,0 +1,7 @@
+{
+  "entropy": {
+    "identical_ordered_display_formulas": 44,
+    "identical_inline_math_multiset": 554,
+    "comparison": "Translates two prose labels inside math; compares all mathematical tokens."
+  }
+}

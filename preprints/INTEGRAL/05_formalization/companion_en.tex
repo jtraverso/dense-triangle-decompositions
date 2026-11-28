@@ -1,0 +1,177 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+% Layout provenance is recorded in 02_validation; the Markdown is semantic authority.
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\hypersetup{pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Triangle decompositions in dense simplicial complexes: a shared Lean companion},pdflang={en},colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\title{Triangle decompositions in dense simplicial complexes: a shared Lean companion}\author{Juan Pablo Traverso Gianini\\\small Independent researcher, Santiago, Chile\\\small \href{mailto:jtraverso@gmail.com}{jtraverso@gmail.com}\\\small \href{https://orcid.org/0009-0003-6068-4096}{ORCID: 0009-0003-6068-4096}}\date{}\begin{document}\raggedbottom\maketitle
+\begin{center}\textbf{Shared formal companion --- Preprint 1.0 --- November 28, 2026}\\Accompanies the DOIs 10.5281/zenodo.24611003, 10.5281/zenodo.24611007\end{center}
+\subsection{Abstract}\label{abstract}
+
+This companion gives the Lean sources for the lattice criterion for integral triangle decompositions and the entropy estimate for their number. We identify the edge and face types, state what each endpoint quantifies over and give a route through the proofs from the two papers to the declarations. One source tree serves both papers. It contains the project-specific imports, the pinned toolchain and the mathlib dependency lock.
+
+\subsection{1. The two statements}\label{the-two-statements}
+
+For Paper A open \texttt{Paper\allowbreak{}AIntegral\allowbreak{}Triangle\allowbreak{}Decomposition.lean} and look for the declaration
+
+{\small\begin{verbatim}
+DLP.paperA_integral_triangle_decomposition
+\end{verbatim}
+}
+
+The complex has vertex type \(\mathrm{Fin}\ n\). The density and the two nonnegative deficits are quantified after the order threshold. The input slack is any positive real. The first conclusion asserts finiteness of the quotient and bounds its cardinality by two. The second is conditional on its being nontrivial. It supplies a linear functional on the integer coordinates of the actual graph edges with values in \(\mathbb Z/4\). The argument of the ordinary arithmetic predicate is defined on unordered vertex pairs. The map restricts this function to the edge subtype before evaluating it. On ordinary arithmetic vectors the evaluation is zero or two and vanishes exactly on lattice members. The final equivalence uses the indicator of the full edge set and a decomposition into allowed faces.
+
+For Paper B open \texttt{Paper\allowbreak{}BEntropy\allowbreak{}Enumeration.lean} and look for
+
+{\small\begin{verbatim}
+DLP.paperB_entropy_enumeration
+\end{verbatim}
+}
+
+The common constant and threshold are chosen after \(\sigma,s\) and before the host. The conclusion first produces positive unit-load weights maximizing the entropy against \emph{every} nonnegative feasible competitor. The multiplicative upper bound holds for that host. Membership of the full indicator in the lattice implies both nonemptiness and the absolute error bound for the logarithm. The separate upper declaration gives a constant depending on \(\sigma\) alone. In the assembly the upper and lower estimates may return different witnesses to the maximum. Testing each witness against the other in its maximizing inequality identifies their objective values.
+
+\subsection{2. Reading the encoding}\label{reading-the-encoding}
+
+The skeleton edge type is an unordered pair with a proof that the pair is present. The face type is a vertex set with a proof that it belongs to the complex. The unordered matrix has entry one for containment of the edge in the face and zero otherwise. Thus summing over the edge subtype introduces no orientation factor in the mass \(|E|/3\). The typed encoding makes permitted host triangles correspond exactly to the faces of the complex. The predicate spelled \textbf{IsPhysical} means that the specified edge-set indicator belongs to the permitted lattice. A proof that a decomposition exists has a separate type. This distinction matters when subtracting a partial packing from a compatible host.
+
+The formal sources retain their development names. Each row below points to an actual module in the archive. The direct imports and the SHA-256 of each file appear in \texttt{lean/\allowbreak{}imports.json}.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.46\linewidth}>{\raggedright\arraybackslash}p{0.48\linewidth}@{}}
+\toprule
+Paper A & Entry module \\
+\midrule
+Ordered witnesses, root symmetry and hard rows & R14\allowbreak{}Host\allowbreak{}Slices, R14\allowbreak{}Hard\allowbreak{}Slices \\
+Single-root absorption & R14\allowbreak{}Single\allowbreak{}Absorber \\
+Pair placement and the supply of disjoint roots & R14\allowbreak{}Pair\allowbreak{}Placement, R14\allowbreak{}Cubic\allowbreak{}Supply \\
+Ordinary generators and short odd relations & R15\allowbreak{}Ordinary\allowbreak{}Generation, R15\allowbreak{}Host\allowbreak{}Short\allowbreak{}Relation \\
+Quotient and mod-four functional & R14\allowbreak{}Lattice\allowbreak{}Index, R14\allowbreak{}Mod\allowbreak{}Four\allowbreak{}Index \\
+Physical switch and parity bank & R14\allowbreak{}Hard\allowbreak{}Physical\allowbreak{}Switch, R14\allowbreak{}Indexed\allowbreak{}Bank\allowbreak{}Placement \\
+Ordinary refined catalog and installation & R11\allowbreak{}Ordinary\allowbreak{}Catalogue\allowbreak{}Input, R14\allowbreak{}Installed\allowbreak{}Physical\allowbreak{}Reserve \\
+Deterministic cover and fixed tolerance & R16\allowbreak{}Deterministic\allowbreak{}Cover, R16\allowbreak{}Fixed\allowbreak{}Tolerance\allowbreak{}Endpoint \\
+Uniform choice of the reserve & R14\allowbreak{}Uniform\allowbreak{}Reserve\allowbreak{}Supply, R16\allowbreak{}Uniform\allowbreak{}Supply\allowbreak{}Endpoint \\
+\bottomrule\end{tabular}
+\end{table}
+
+The ordinary catalog uses the refined absorption theorem of Delcourt and Postle. The multiplicity bound on the catalog is used when many private gadgets are installed. The weighted matching input is the pseudorandom matching theorem of Ehard, Glock and Joos, in the form used by the fixed-tolerance argument. The sources of these inputs and of the physical typed absorption infrastructure are included in the transitive source tree.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.46\linewidth}>{\raggedright\arraybackslash}p{0.48\linewidth}@{}}
+\toprule
+Paper B & Entry module \\
+\midrule
+Stationarity, relative entropy and link inversion & R10\allowbreak{}Gibbs\allowbreak{}Stationarity, R10\allowbreak{}Gibbs\allowbreak{}KL, R10\allowbreak{}Link\allowbreak{}Potential \\
+Bounds on the potentials & R10\allowbreak{}Uniform\allowbreak{}Gibbs \\
+Exposure of an edge, threshold tests and integral & R10\allowbreak{}Host\allowbreak{}Priority\allowbreak{}Tests, R10\allowbreak{}Upper\allowbreak{}Entropy\allowbreak{}Integral \\
+Deleting a reserve and comparing objectives & R10\allowbreak{}Counting\allowbreak{}Entropy\allowbreak{}Transfer \\
+Stopped estimates and simultaneous good histories & R08\allowbreak{}Power\allowbreak{}History\allowbreak{}Budgets, R10\allowbreak{}Power\allowbreak{}Good\allowbreak{}Histories \\
+Conflict-free reserve cover and physical completion & R11\allowbreak{}Reserve\allowbreak{}Cover\allowbreak{}LLL, R10\allowbreak{}Physical\allowbreak{}Gibbs\allowbreak{}Lower\allowbreak{}Bound \\
+Installing the power-scale reserve & R14\allowbreak{}Power\allowbreak{}Physical\allowbreak{}Reserve \\
+One-sided uniform estimates & Paper\allowbreak{}BUniform\allowbreak{}Upper, Paper\allowbreak{}BUniform\allowbreak{}Lower \\
+\bottomrule\end{tabular}
+\end{table}
+
+To trace the saving exponent, start with \textbf{PaperBUniformLower}. The choice of exponents is passed to the good-history bound on the surviving subhost. Its degree estimate is used by the conflict-free cover. The sparse entropy transfer returns to the original host after this counting step. In the reverse direction, start with the integral in \textbf{R10UpperEntropyIntegral}. The parameter there is the square root of the face-weight cap. Substituting \(W/n\) for the cap and \(2|E|\le n^2\) in \textbf{PaperBUniformUpper} produces \(\pi\sqrt W/6\) as the coefficient of \(n^{3/2}\).
+
+\subsection{3. Source tree and reproduction}\label{source-tree-and-reproduction}
+
+The archive contains 634 imported project modules, plus the short entry point \texttt{Dense\allowbreak{}Triangle\allowbreak{}Papers.lean}. Of the 634, 275 are in the present papers' development, 29 come from the DLP development, 224 from refined absorption and 106 from physical typed absorption. Following just the imports of the Paper A endpoint reaches 507. These numbers count modules, including shared definitions, and do not count theorem statements. The leaf imports from mathlib and the Lean distribution are listed separately. The package uses Lean 4.35.0-rc3 and mathlib revision
+
+{\small\begin{verbatim}
+c55e6e786f49471c72fbddbec5415808896aec1e
+\end{verbatim}
+}
+
+From the \textbf{lean} directory of the archive, the reproduction commands are
+
+{\small\begin{verbatim}
+lake exe cache get
+lake build DenseTrianglePapers
+lake env lean DenseTrianglePapers.lean
+\end{verbatim}
+}
+
+These commands fetch the mathlib cache, build the shared library and print both axiom lists. Its entry module imports both endpoints. Paper B imports A and the one-sided counting modules. Both lines in \texttt{endpoint-audit.txt} list \textbf{propext}, \textbf{Classical.choice} and \textbf{Quot.sound}.
+
+The archived Linux build of the joint entry point reproduced the two axiom reports. The source files and dependency pins in this edition match that build. Six extension modules were replayed separately, with 24 printed declarations. The larger historical R6 replay exhausted the runner's disk before its 504-declaration audit. The release records distinguish these scopes. The edition uses the recorded build and the source hashes.
+
+\subsubsection{Fractional feasibility and the sparse reserve}\label{fractional-feasibility-and-the-sparse-reserve}
+
+For the larger intercepts, compare the discharging and optimized analytic modules in the DLP source tree with Proposition 1.2 of Paper A. The independent rational calculation in \textbf{research/check.py} expands the degree-six numerator on six intervals and computes every Bernstein coefficient. Its output records the minima and the exact slacks in the multipartite example. \textbf{research/check.wl} supplies the polynomial calculation in Wolfram Language.
+
+The sparse reserve used in both papers is stated as Paper A, Lemma 6.1. The extension note in \texttt{research/\allowbreak{}EXTENSIONS.md} derives the conditional count, gives a nonextendible prescribed packing, and tests the proposed stability assertion under skeleton edits. The additional file \texttt{research/\allowbreak{}Prescribed\allowbreak{}Packing.lean} develops the deletion bijection. To check it after building the project, run the following command from the archive's \textbf{lean} directory.
+
+{\small\begin{verbatim}
+lake env lean ../research/PrescribedPacking.lean
+\end{verbatim}
+}
+
+\subsection{4. The vertex cut and prescribed faces}\label{the-vertex-cut-and-prescribed-faces}
+
+Paper A, Theorem 8.1 starts with the representative from Theorem 1.1. The declaration \texttt{paperA\_\allowbreak{}cut\_\allowbreak{}membership} takes the original density hypotheses and a nontrivial quotient. It produces vertex labels and proves the equivalence between membership of an ordinary triangle column and evenness of the four-label sum for a permitted filling vertex. The supporting declarations prove uniqueness of the labels up to translation and invariance of the odd edge coefficients under a change of lift. The reconstruction from six triangle bits is a written consequence of the tetrahedron calculation.
+
+For Paper A, Corollary 8.2, \texttt{avoid\_\allowbreak{}all\_\allowbreak{}but\_\allowbreak{}one} accepts the original compatible host and a set of retained faces. A bound on the number of deleted faces through each edge gives an exact decomposition after restoring at most one face. The separate index calculation proves stability for nested subgroups. For Paper B, Proposition 7.1, \texttt{extension\_\allowbreak{}sum} proves the finite incidence count. The product estimates, the sharp example and the comparison with Tang and Zhao are written arguments.
+
+The additional sources and their axiom reports are in \textbf{research/extensions/}. After the shared project has been built, copy \texttt{Extension\allowbreak{}Lemmas.lean} and \texttt{Face\allowbreak{}Avoidance.lean} from that folder to the project's \textbf{lean} directory. Run these commands there:
+
+{\small\begin{verbatim}
+lake env lean -o .lake/build/lib/lean/ExtensionLemmas.olean ExtensionLemmas.lean
+lake env lean FaceAvoidance.lean
+\end{verbatim}
+}
+
+These modules were checked separately against the compiled dependencies. The shared root imports the two main paper endpoints. The extra modules document the later extensions and are checked by the commands above.
+
+\subsection{5. Restricting the skeleton and prescribing a packing}\label{restricting-the-skeleton-and-prescribing-a-packing}
+
+Paper A, Proposition 8.3 uses \texttt{sparse\_\allowbreak{}character\_\allowbreak{}kernel} and \texttt{paperA\_\allowbreak{}original\_\allowbreak{}odd\_\allowbreak{}character} in \texttt{Parity\allowbreak{}After\allowbreak{}Prescription.lean}. The first restricts the old mod-four character to the smaller skeleton and identifies its kernel. The second supplies an edge with an odd coefficient. The written proof shows that these labels recover the old cut on the new connected skeleton. \texttt{restore\_\allowbreak{}character\_\allowbreak{}face} and \texttt{paperA\_\allowbreak{}residual\_\allowbreak{}parity} cover the two completion alternatives. The example with two faces that are individually extendible is a written consequence.
+
+For Paper B, Proposition 8.1, \texttt{entropy\_\allowbreak{}response} identifies the change in the objective after deleting a packing. \texttt{divergence\_\allowbreak{}le\_\allowbreak{}load\_\allowbreak{}sq} controls the entropy cost of rebalancing the surviving weights by the squared residual load defect, and \texttt{abs\_\allowbreak{}entropy\_\allowbreak{}response\_\allowbreak{}le} combines the two costs. These declarations appear in \texttt{Fixed\allowbreak{}Packing.lean}. The incidence estimate for the dense links and the application of the fractional formula to a compatible residual are given in the written proof. \texttt{Rooted\allowbreak{}Star.lean} gives the one-step cardinal identity under interchange of partners and the product identity for successive prescriptions. \texttt{Small\allowbreak{}Support.lean} proves the bound on edges incident with few supported faces. Its input is the avoidance theorem in A. The logarithmic obstruction and the midpoint estimate for the rooted star are written deductions. The general counting identity retains the difference of the two counting remainders.
+
+The archive contains the sources, proof notes and prior axiom reports in \texttt{research/\allowbreak{}fixed-packing/\allowbreak{}README.md} and \texttt{research/\allowbreak{}parity-after-prescription/\allowbreak{}README.md}. The sources are separate from the shared entry point. To reproduce the extension checks, copy \texttt{Extension\allowbreak{}Lemmas.lean}, \texttt{Face\allowbreak{}Avoidance.lean}, \texttt{Parity\allowbreak{}After\allowbreak{}Prescription.lean}, \texttt{Fixed\allowbreak{}Packing.lean}, \texttt{Rooted\allowbreak{}Star.lean} and \texttt{Prescribed\allowbreak{}Packing.lean} into the built Lean project. Elaborate \texttt{Extension\allowbreak{}Lemmas.lean} and then \texttt{Face\allowbreak{}Avoidance.lean} with the output option as above, so \texttt{Parity\allowbreak{}After\allowbreak{}Prescription.lean} can import them. The three other replay targets can be elaborated separately. To check \texttt{Small\allowbreak{}Support.lean}, first elaborate \texttt{Fixed\allowbreak{}Packing.lean} with the output option and reuse the compiled \texttt{Face\allowbreak{}Avoidance.lean}.
+
+The explicit placement bounds in Paper A, Lemma 5.1, the quadratic range in Paper B, Proposition 7.1, and the host-level obstruction in Paper B, Proposition 8.3, are written deductions in this edition. The Lean entry for the averaged count proves the double-counting identity. The product bounds in the proof of Proposition 7.1 give the stated range.
+
+\subsection{Acknowledgments}\label{acknowledgments}
+
+The author is deeply grateful to his wife María Paz and his children Lucas, Juan Cristóbal, Francisca, Raimundo and Benjamín for their love, patience and support.
+
+\subsection{Use of artificial intelligence and computational tools}\label{use-of-artificial-intelligence-and-computational-tools}
+
+ChatGPT/Codex (OpenAI) assisted with the Lean development, the review of constants and the preparation of this manuscript. Lean and mathlib were used to check the formal statements identified in the shared companion. The author remains responsible for the arguments, citations, code and presentation.
+
+\subsection{References}\label{references}
+
+{[}1{]} M. Delcourt, T. Lesgourgues and L. Postle. \emph{Triangle decompositions of two-dimensional simplicial complexes}. \url{https://arxiv.org/abs/2611.28360v1}
+
+{[}2{]} M. Delcourt and L. Postle. \emph{Refined absorption: a new proof of the existence conjecture}. \url{https://arxiv.org/abs/2402.17855}
+
+{[}3{]} S. Ehard, S. Glock and F. Joos. \emph{Pseudorandom hypergraph matchings}. Combinatorics, Probability and Computing 29 (2020), 868--885. \url{https://arxiv.org/abs/1907.09946}
+
+\end{document}
