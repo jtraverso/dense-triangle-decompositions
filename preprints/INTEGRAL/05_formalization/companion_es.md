@@ -80,7 +80,7 @@ lake env lean DenseTrianglePapers.lean
 
 Estos comandos descargan la caché de mathlib, compilan la biblioteca común e imprimen las dos listas de axiomas. El módulo de entrada importa ambos enunciados finales. El artículo B importa A y los módulos de las cotas unilaterales. Las dos líneas de **endpoint-audit.txt** enumeran **propext**, **Classical.choice** y **Quot.sound**.
 
-La compilación archivada en Linux del módulo común reprodujo los dos informes de axiomas. Las fuentes y revisiones de las dependencias de esta edición coinciden con las de aquella compilación. Se repitió por separado la verificación de seis módulos de extensión y se imprimieron 24 declaraciones. El replay histórico R6, de mayor alcance, agotó el disco del ejecutor antes de la auditoría de sus 504 declaraciones. Los registros de edición distinguen ambos alcances. La presente edición utiliza la compilación registrada y las huellas de las fuentes.
+La compilación archivada en Linux del módulo común reprodujo los dos informes de axiomas. Las fuentes y revisiones de las dependencias de esta edición coinciden con las de aquella compilación. Se repitió por separado la verificación de seis módulos de extensión y se imprimieron 24 declaraciones. Una compilación limpia e independiente del proyecto histórico R6 reprodujo los informes de axiomas de sus 504 declaraciones en el orden original. Cada informe contiene únicamente axiomas del mismo conjunto de tres elementos. Los registros de la edición identifican las huellas de las fuentes y la ejecución del núcleo correspondientes a cada verificación.
 
 ### Factibilidad fraccional y reserva dispersa
 

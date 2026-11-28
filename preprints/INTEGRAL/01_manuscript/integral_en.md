@@ -263,7 +263,7 @@ $$
 $$
 **Conclusion of the proof of Theorem 1.1.** An unused candidate therefore exists and covers the edge using two fresh edges of $X$. Write $Y$ for all the reserve edges used in this way. Subtract from $\mathbf1_E$ the incidence of the packing, of the covering triangles and of a basal decomposition of $A$. The remainder is precisely $\mathbf1_{X\setminus Y}$. If $\mathbf1_E\in L$, the remainder belongs to $L$ and the absorber decomposes $A\cup(X\setminus Y)$. Together these faces partition $E$. Conversely, summing the columns of any permitted decomposition gives $\mathbf1_E\in L$. $\square$
 
-**Lemma 6.1 (reserve at a power scale).** Fix $0<\zeta<1/4$. Under (1), $d_1,d_2\ge0$ and $637d_1+500d_2\le137$, there are $U_\zeta,N_\zeta$ such that every host of order $n\ge N_\zeta$ has disjoint edge sets $X,A$ with the following properties:
+**Lemma 6.1 (reserve at a power scale).** Fix $0<\zeta<1/4$. Suppose $d_1,d_2\ge0$ satisfy (1) and (2) with $\sigma=0$. Then there are $U_\zeta,N_\zeta$ such that every such host of order $n\ge N_\zeta$ has disjoint edge sets $X,A$ with the following properties:
 $$
  \Delta(X\cup A)\le U_\zeta n^{1-\zeta},\qquad
  |\{w\in E_{uv}:uw,vw\in X\}|\ge n^{1-2\zeta}/4\quad(uv\in E).

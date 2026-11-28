@@ -8,7 +8,7 @@
         5,
         9
       ],
-      "pdf_sha256": "e9847c48973b5e2f74c54c3d121455a0d43978654f077dca3a62393871392fae",
+      "pdf_sha256": "a2231f91e75676c5eb1bb945be4fe37c03e79cb199c9069b568fdce3684a999a",
       "overfull_boxes": 0,
       "missing_characters": 0
     },
@@ -18,21 +18,21 @@
         6,
         9
       ],
-      "pdf_sha256": "94b749e7947d9a7146d723be3a3b658cc7533fa96e7eda540dcdc451cdda2c5d",
+      "pdf_sha256": "7ee91ef36c1351f3cbcd9235b9a05fc65f5d3e3bbf76ec697575e558cdd822b5",
       "overfull_boxes": 0,
       "missing_characters": 0
     },
     "companion_en": {
       "pages": 5,
       "figures_on_pages": [],
-      "pdf_sha256": "fee3ae8116044c88cf79997f0a6489d86b93f2ac393d54dd7836f0dec28dbce6",
+      "pdf_sha256": "5468fa4888932f7fa41cf73cf35d8e54075009eab02615c5539ad88a5eb2e685",
       "overfull_boxes": 0,
       "missing_characters": 0
     },
     "companion_es": {
       "pages": 5,
       "figures_on_pages": [],
-      "pdf_sha256": "cedc19d1ef7066c3363a47e20d8aa23006208cbe3ecd7e8e8451a58069303de3",
+      "pdf_sha256": "145d2cc15cd0ea0fbb1f0e1e8cc097c212c05ea23fe19862a955c03fc74ee744",
       "overfull_boxes": 0,
       "missing_characters": 0
     }

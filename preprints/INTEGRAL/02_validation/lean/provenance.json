@@ -19,8 +19,15 @@
     "ParityAfterPrescription": 4
   },
   "extension_replay_status": "PASS",
-  "historical_baseline_job": "140933789044",
-  "historical_504_replay": "INCOMPLETE_RUNNER_DISK_FULL",
+  "historical_baseline_job": "140959221629",
+  "historical_504_replay": "PASS",
   "small_support": "separate stored declaration report in research/fixed-packing/support-audit.txt",
-  "source_zip_sha256": "4f84017c54f4983b810acf243a4eba8f42316d6e604e5a06fa7e7b8aff7dd0e9"
+  "source_zip_sha256": "4f84017c54f4983b810acf243a4eba8f42316d6e604e5a06fa7e7b8aff7dd0e9",
+  "previous_historical_baseline_job": "140933789044",
+  "historical_replay_run": "46138561182",
+  "historical_replay_workflow_commit": "8737431a7415ef853c06c805bcdaa5f6e4ec3284",
+  "historical_endpoint_count": 504,
+  "historical_source_files_checked": 640,
+  "historical_handoff_sha256": "e3ace3cb74b9969a29036af1b48a3f81e99ca84ad6dee19b5855b1d472807513",
+  "historical_evidence_sha256": "db9c151a8e0c5ca23a49527e3270af26dcac52f8401e3334ba03495a648aeedc"
 }

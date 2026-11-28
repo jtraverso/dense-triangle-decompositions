@@ -22,4 +22,6 @@ Paper A determines when a dense graph admits a decomposition using a prescribed 
 - [Internal review and scope](publication/AUDIT.md) · [machine-readable audit](publication/JOINT_RELEASE_AUDIT.json)
 - [Citations and article identifiers](CITATION.md) · [series and editions](SERIES.md)
 
+The historical R6 build and its 504 declaration checks passed in a separate [replay](preprints/INTEGRAL/02_validation/lean/historical-r6-replay.zip). The main paper endpoints retain their [original clean-build evidence](preprints/INTEGRAL/02_validation/lean/clean-build-evidence.zip).
+
 To verify a checkout, run **python scripts/verify_release.py** from its root. The script checks digests, source identity, formula correspondence, the finite gadget and the distribution inventory. The companion gives the commands for readers who wish to reproduce the Lean build.

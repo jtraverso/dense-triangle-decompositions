@@ -119,7 +119,7 @@ lake env lean DenseTrianglePapers.lean
 
 These commands fetch the mathlib cache, build the shared library and print both axiom lists. Its entry module imports both endpoints. Paper B imports A and the one-sided counting modules. Both lines in \texttt{endpoint-audit.txt} list \textbf{propext}, \textbf{Classical.choice} and \textbf{Quot.sound}.
 
-The archived Linux build of the joint entry point reproduced the two axiom reports. The source files and dependency pins in this edition match that build. Six extension modules were replayed separately, with 24 printed declarations. The larger historical R6 replay exhausted the runner's disk before its 504-declaration audit. The release records distinguish these scopes. The edition uses the recorded build and the source hashes.
+The archived Linux build of the joint entry point reproduced the two axiom reports. The source files and dependency pins in this edition match that build. Six extension modules were replayed separately, with 24 printed declarations. A separate clean build of the frozen R6 project reproduced the axiom reports for all 504 declarations in their original order. Each report lists only axioms from the same three-element set. The release records identify the source hashes and the kernel run for each of these checks.
 
 \subsubsection{Fractional feasibility and the sparse reserve}\label{fractional-feasibility-and-the-sparse-reserve}
 

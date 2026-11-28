@@ -40,9 +40,29 @@ def check_math(en, es):
     require(left[1] == right[1], f'{en.stem} inline differences: '+str((left[1]-right[1],right[1]-left[1]))[:500])
     return len(left[0]), sum(left[1].values())
 
+def check_historical_replay():
+    with ZipFile(validation/'lean/historical-r6-replay.zip') as evidence:
+        frozen = evidence.read('audit-inventory.json')
+        require(digest(frozen) == 'b57a3a2f8f06c8d06a5e965ed65affb08f52d68b2c4e9710e4433b4fdf8993b7',
+                'R6 inventory fingerprint')
+        expected = json.loads(frozen)['endpoints']
+        report = json.loads(evidence.read('axioms.json'))
+        require(report['passed'] and not report['failures'], 'R6 axiom checker')
+        require(len(expected) == 504 and list(report['endpoints']) == expected, 'R6 inventory order')
+        log = evidence.read('axioms.log').decode()
+        pattern = r"'([^']+)' (?:depends on axioms:\s*\[([^]]*)\]|does not depend on any axioms)"
+        entries = re.findall(pattern, log)
+        require([name for name, _ in entries] == expected, 'R6 kernel output order')
+        for name, printed in entries:
+            axioms = sorted(filter(None, map(str.strip, printed.split(','))))
+            require(axioms == report['endpoints'][name], name)
+            require(set(axioms) <= {'propext', 'Classical.choice', 'Quot.sound'}, name)
+    print('PASS. All 504 historical R6 axiom reports match the frozen inventory.')
+
 def main():
     for folder in [root,a,b]:
         check_manifest(folder)
+    check_historical_replay()
     for en in sorted((root/'preprints').rglob('*_en.md')):
         es = en.with_name(en.name.replace('_en.md','_es.md'))
         print(en.stem, 'matching display and inline expressions', *check_math(en,es))

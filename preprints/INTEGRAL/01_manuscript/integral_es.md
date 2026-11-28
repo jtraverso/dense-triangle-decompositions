@@ -263,7 +263,7 @@ $$
 $$
 **Conclusión de la demostración del Teorema 1.1.** Queda un candidato disponible que cubre la arista usando dos aristas nuevas de $X$. Sea $Y$ el conjunto de aristas de reserva usadas así. Restamos de $\mathbf1_E$ las incidencias del empaquetamiento, los triángulos de cobertura y una descomposición de base de $A$. El resto es exactamente $\mathbf1_{X\setminus Y}$. Si $\mathbf1_E\in L$, el resto pertenece a $L$ y el absorbedor descompone $A\cup(X\setminus Y)$. Estas caras forman una partición de $E$. Recíprocamente, al sumar las columnas de cualquier descomposición permitida resulta $\mathbf1_E\in L$. $\square$
 
-**Lema 6.1 (reserva a escala de potencia).** Fijemos $0<\zeta<1/4$. Bajo (1), $d_1,d_2\ge0$ y $637d_1+500d_2\le137$, existen $U_\zeta,N_\zeta$ tales que todo complejo de orden $n\ge N_\zeta$ admite conjuntos disjuntos de aristas $X,A$ con las siguientes propiedades.
+**Lema 6.1 (reserva a escala de potencia).** Fijemos $0<\zeta<1/4$. Supongamos que $d_1,d_2\ge0$ satisfacen (1) y (2) con $\sigma=0$. Entonces existen $U_\zeta,N_\zeta$ tales que todo complejo de orden $n\ge N_\zeta$ que satisface estas hipótesis admite conjuntos disjuntos de aristas $X,A$ con las siguientes propiedades.
 $$
  \Delta(X\cup A)\le U_\zeta n^{1-\zeta},\qquad
  |\{w\in E_{uv}:uw,vw\in X\}|\ge n^{1-2\zeta}/4\quad(uv\in E).

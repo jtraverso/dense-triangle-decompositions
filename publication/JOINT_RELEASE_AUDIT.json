@@ -9,16 +9,18 @@
     "editorial_and_bilingual_math": "PASS",
     "pdf_inspection": "PASS",
     "archived_main_source_identity": "PASS",
-    "extension_source_identity": "PASS"
+    "extension_source_identity": "PASS",
+    "historical_504_declarations": "PASS"
   },
   "pages_inspected": 68,
   "freeze_sha256": "4f84017c54f4983b810acf243a4eba8f42316d6e604e5a06fa7e7b8aff7dd0e9",
   "main_build_evidence": "archived clean build",
   "freeze_rebuilt": false,
-  "historical_504_replay": "INCOMPLETE_RUNNER_DISK_FULL",
+  "historical_504_replay": "PASS",
   "open_internal_findings": 0,
   "records": {
     "ENTROPY_RELEASE_AUDIT.json": "4eb53fe0866033955ccdf62e6175639353baffce585baaea67506e0e9c14feb2",
-    "INTEGRAL_RELEASE_AUDIT.json": "59a7d4e1501c042ddbb62b4b8f6a53382ba6307d25886c9ff2fa123b7b2e281a"
-  }
+    "INTEGRAL_RELEASE_AUDIT.json": "0afb943ad9a86f2c5073c28b11dc0b4308e8f7383226a1c3f82e0ed5f3f427f1"
+  },
+  "historical_replay_run": "46138561182"
 }
