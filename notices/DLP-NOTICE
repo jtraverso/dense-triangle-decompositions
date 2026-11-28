@@ -1,0 +1,46 @@
+The file DLP/Imported/Farkas.lean is copied byte-for-byte from
+jtraverso/nash-williams-lean at commit
+2603197abdbf0a600ec663f6f046f70fbd209d4a,
+RequestProject/Fractional/Farkas.lean.
+Copyright (c) 2026 Juan Pablo Traverso Gianini. Apache-2.0.
+
+The mathematical source for the simplicial-complex discharging argument is
+Michelle Delcourt, Thomas Lesgourgues and Luke Postle,
+Triangle decompositions of two-dimensional simplicial complexes,
+arXiv:2611.28360v1, 20 November 2026.
+
+The weighted packing and typed integral decomposition results are imported from
+jtraverso/physical-typed-absorption at commit
+9d36e80d75d81d9eabbfacd370dc4394b54e3d52.
+The present project does not assert that these pre-existing results are new.
+
+DLP/ReferenceBankPlacement.lean preserves the BankPlacement.lean proof from
+STEINER-PROFILES in jtraverso/latinon-entropy-ldp at revision
+80f5a4b32599f515d0d6ee30ac0d579915d4c5b4, as recorded in the module header.
+DLP/TypeFibreCounts.lean adapts the physical
+type counts and incidence identities of the same work to this project's
+multiset profile representation. These reused proofs retain their attribution
+to Juan Pablo Traverso Gianini; the present extension does not claim them
+as newly discovered mathematical results.
+
+DLP/Imported/NashWilliams/ contains 64 files from the dependency closure of
+RequestProject/NW18/Theorem26Proof.lean in jtraverso/nash-williams-lean at
+commit 2603197abdbf0a600ec663f6f046f70fbd209d4a. Their module import paths are
+adapted for this project. The original closure has 72 project modules;
+seven shared modules are reused from the pinned physical-typed-absorption
+dependency, and the Farkas module is reused from DLP/Imported/Farkas.lean.
+Copyright (c) 2026 Juan Pablo Traverso Gianini. Apache-2.0.
+Original paths, hashes, and the import transformations are recorded in
+DLP/Imported/NashWilliams/PROVENANCE.json.
+
+The copied RequestProject/Pseudorandom/Freedman.lean declarations are isolated
+under DLP.Imported.NashWilliams.Freedman, with the two references in the copied
+NW18/Sampling/Prob.lean qualified accordingly. This namespace transformation
+prevents a collision with the physical dependency's independently imported
+RequestProject/PaschEGJ13/Freedman.lean. The shared probability primitives and
+the mathematical proof bodies are retained; the physical dependency is unchanged.
+
+The new proof assembly and extensions were developed with AI assistance.
+Attribution of the underlying mathematical results is documented in README.md
+and docs/DLP_COMPARISON.md. No independent human review or priority claim is
+implied by the compilation and axiom audit.

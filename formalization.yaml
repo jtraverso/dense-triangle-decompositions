@@ -1,0 +1,67 @@
+version: "v0.4"
+project:
+  name: "Integral triangle decompositions and maximum-entropy enumeration in dense simplicial complexes"
+  description: "Joint formalization of Theorem 1.1 of Paper A and the main uniform counting theorem of Paper B. The Challenge states both results for a graph with a prescribed family of faces."
+  authors: ["Juan Pablo Traverso Gianini"]
+  responsible_maintainers: ["Juan Pablo Traverso Gianini"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C70", "05B40"]
+sources:
+  - title: "Integral triangle decompositions in dense simplicial complexes"
+    authors: ["Juan Pablo Traverso Gianini"]
+    id: "https://github.com/jtraverso/dense-triangle-decompositions/blob/584822952a948df137426e0fb2965a8db94730e0/preprints/INTEGRAL/01_manuscript/integral_en.pdf"
+    type: "preprint"
+    location: "Preprint 1.0, Theorem 1.1"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes"
+    authors: ["Juan Pablo Traverso Gianini"]
+    id: "https://github.com/jtraverso/dense-triangle-decompositions/blob/584822952a948df137426e0fb2965a8db94730e0/preprints/ENTROPY/01_manuscript/entropy_en.pdf"
+    type: "preprint"
+    location: "Preprint 1.0, Theorem 1.1"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+related_formalizations:
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000014&version=1"
+    relationship: "builds-on"
+    note: "The joint freeze reuses parts of the DLP complex and fractional-feasibility development. This comparison concerns the two later preprints."
+  - id: "https://github.com/jtraverso/physical-typed-absorption/tree/9d36e80d75d81d9eabbfacd370dc4394b54e3d52"
+    relationship: "builds-on"
+    note: "The shared project includes typed triangle and absorption modules with their notices."
+status:
+  scope: "Two main endpoints. Later prescription results and the 504 historical R6 declarations are outside this comparator."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT/Codex (OpenAI)"]
+      framework: "Codex (OpenAI)"
+      tool_setup: "Lean 4, pinned mathlib, axiom audits and the two compiled endpoints of the shared project."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local Windows machine and GitHub-hosted Linux runners"
+      prompting_notes: "Author instructions in Spanish."
+fidelity:
+  divergences: "The index is expressed using the quotient of the ordinary triangle span by the permitted lattice. Faces are finite vertex sets and edge coordinates are unordered. Paper B uses the cardinality of a finite design set and a uniform bound on its logarithm only on compatible hosts."
+review:
+  status: "agent-reviewed"
+  reviewers: ["ChatGPT/Codex (OpenAI)"]
+  notes: "Codex checked the endpoint interfaces and archived kernel evidence. The author also used Claude (Anthropic) for review of the manuscripts and supporting verification records."
+alignment:
+  namespace: "DLP.Palomar"
+  statements:
+    - source: "Paper A, Theorem 1.1"
+      lean: "DLP.Palomar.paperA_integral_triangle_decomposition"
+      module: "Solution"
+      status: "proved"
+    - source: "Paper B, Theorem 1.1"
+      lean: "DLP.Palomar.paperB_entropy_enumeration"
+      module: "Solution"
+      status: "proved"
