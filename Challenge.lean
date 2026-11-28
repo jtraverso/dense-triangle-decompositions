@@ -168,7 +168,6 @@ namespace DLP.OptimizedAnalytic
 def alpha : ℝ := 137 / 637
 
 def beta : ℝ := 137 / 500
-def alpha : ℝ := 137 / 637
 
 end DLP.OptimizedAnalytic
 namespace DLP.Palomar

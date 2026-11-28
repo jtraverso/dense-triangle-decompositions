@@ -1,5 +1,7 @@
 # Triangle decompositions in dense simplicial complexes
 
+This branch is the Palomar comparison project for the two main theorems. The [published preprint 1.0](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/v1.0) contains the edition and its checksum manifests. The code license is [Apache-2.0](LICENSE), and the [manuscript rights notice](publication/MANUSCRIPT_RIGHTS.md) covers the accompanying publications.
+
 **Juan Pablo Traverso Gianini · Preprints 1.0 · November 28, 2026**
 
 Paper A determines when a dense graph admits a decomposition using a prescribed family of triangles. It gives a lattice criterion and identifies the single possible additional parity obstruction. Paper B counts the decompositions of a compatible host through the maximum entropy of its permitted fractional decompositions. The two papers share one Lean source archive.
