@@ -56,7 +56,7 @@ El Teorema 1.4 de [1] enuncia el resultado fraccional con los dos interceptos de
 
 **Proposición 1.2.** Bajo (1) y (2), sea $h=\alpha\sigma$. Todo vector de demandas $b$ que cumpla $|b_e-1|\le h/(2+h)$ es el vector de cargas de una ponderación no negativa de las caras permitidas.
 
-**Demostración.** Sea $\phi$ una ponderación dual de las aristas cuya suma en cada cara permitida es no negativa. Una arista es roja si $\phi_e<0$ y azul en caso contrario. Para una arista roja $uv$ con $\phi_{uv}=-w$, ordenamos los extremos según el número de aristas rojas incidentes. Al dividir ambos grados por $n$ obtenemos $0<y\le x<1$, con $x$ en $u$. Para una ponderación con suma no negativa en cada cara permitida, DLP [1, Proposición 3.2] da $\mathrm{ch}_F^\phi(e)\ge0$ en cada arista azul, que por tanto transfiere a lo sumo su peso inicial. La Proposición 3.3 de [1] supone $(d_1,d_2)\in(0,1]\times[0,1]$, (1) y una ponderación de este tipo distinta de cero. Para la carga total recibida $\Delta_\phi(uv)$ da $\Delta_\phi(uv)/w\ge F$, con $0<y\le x<1$ y $x+y\le1+d_2$. La presencia de una arista roja garantiza que la ponderación es no nula. Un grafo simple que cumple (1) satisface $d_1\ge1/n$. Los interceptos decimales aparecen en [1, Proposición 3.4], donde DLP acotan inferiormente la función $F$. Con $d=d_1+d_2$, $a=1-d_1$ y $z_+=\max(z,0)$, su forma normalizada es
+**Demostración.** Sea $\phi$ una ponderación dual de las aristas cuya suma en cada cara permitida es no negativa. Supongamos primero que $\phi_e\ne0$ para toda arista $e$. Una arista es roja si $\phi_e<0$ y azul en caso contrario. Para una arista roja $uv$ con $\phi_{uv}=-w$, ordenamos los extremos según el número de aristas rojas incidentes. Al dividir ambos grados por $n$ obtenemos $0<y\le x<1$, con $x$ en $u$. Para una ponderación con suma no negativa en cada cara permitida, DLP [1, Proposición 3.2] da $\mathrm{ch}_F^\phi(e)\ge0$ en cada arista azul, que por tanto transfiere a lo sumo su peso inicial. La Proposición 3.3 de [1] supone $(d_1,d_2)\in(0,1]\times[0,1]$, (1) y una ponderación de este tipo que no se anula en ninguna arista. Para la carga total recibida $\Delta_\phi(uv)$ da $\Delta_\phi(uv)/w\ge F$, con $0<y\le x<1$ y $x+y\le1+d_2$. Un grafo simple que cumple (1) satisface $d_1\ge1/n$. Los interceptos decimales aparecen en [1, Proposición 3.4], donde DLP acotan inferiormente la función $F$. Con $d=d_1+d_2$, $a=1-d_1$ y $z_+=\max(z,0)$, su forma normalizada es
 $$
  F=\left(\frac1{2(1+d_2-x)}+\frac1{2y}-\frac1{2x}\right)(x-d)_+
     +\frac{(y-d)_+}{2(1+d_2-y)}+\frac{a-d}{2x}.
@@ -94,7 +94,12 @@ $$
  \sum_e b_e\phi_e\ge S-\rho\sum_e|\phi_e|
        =(1-\rho)S-2\rho M\ge0.
 $$
-El lema de Farkas da $Aw=b$ con $w\ge0$. $\square$
+Para una ponderación dual arbitraria $\phi$ con suma no negativa en cada cara permitida y cualquier $\varepsilon>0$, DLP [1, Proposición 2.3] proporciona otra ponderación $\phi'\ge\phi$ con esa propiedad, que no se anula en ninguna arista y satisface $\sum_e(\phi'_e-\phi_e)\le\varepsilon$. El argumento anterior da $\langle b,\phi'\rangle\ge0$. Como $0<b_e\le1+\rho$ y cada incremento es no negativo,
+$$
+ 0\le\langle b,\phi'-\phi\rangle
+   \le (1+\rho)\sum_e(\phi'_e-\phi_e)\le(1+\rho)\varepsilon .
+$$
+Por tanto, $\langle b,\phi\rangle\ge-(1+\rho)\varepsilon$. Al hacer $\varepsilon\downarrow0$ obtenemos $\langle b,\phi\rangle\ge0$ para toda ponderación dual. El lema de Farkas da $Aw=b$ con $w\ge0$. $\square$
 
 Como comparación, la minimización numérica para $\beta=137/500$ da $\min H-4\approx 2.85\times10^{-4}$. Variando $\beta$ se obtiene una frontera numérica próxima a $0.27405249$ para esta estimación univariada, unos $0.00005249$ por encima del intercepto certificado. Una cota superior exacta para este certificado se obtiene con $r=46872/100000$: en $\beta=274053/10^6$ la sustitución directa da $H(r)<4$. Ambos términos que dependen de $\beta$ decrecen con $\beta$, por lo que la desigualdad falla para todo valor mayor. Como observaron DLP después de [1, Teorema 1.4], su regla de primer orden ya da un intercepto del grafo cercano a $0.215$. El cálculo exacto certifica el aumento simultáneo del intercepto de caras ausentes y el margen de demanda.
 

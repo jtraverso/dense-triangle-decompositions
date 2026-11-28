@@ -20,7 +20,7 @@
   "open_internal_findings": 0,
   "records": {
     "ENTROPY_RELEASE_AUDIT.json": "4eb53fe0866033955ccdf62e6175639353baffce585baaea67506e0e9c14feb2",
-    "INTEGRAL_RELEASE_AUDIT.json": "0afb943ad9a86f2c5073c28b11dc0b4308e8f7383226a1c3f82e0ed5f3f427f1"
+    "INTEGRAL_RELEASE_AUDIT.json": "9e9e718d06b13062df27799f7a5de51af4c39d8a851d1cd487552af0839b490c"
   },
   "historical_replay_run": "46138561182"
 }

@@ -56,7 +56,7 @@ Theorem 1.4 of [1] states the fractional result with the two decimal intercepts 
 
 **Proposition 1.2.** Under (1) and (2), put $h=\alpha\sigma$. Every demand vector $b$ satisfying $|b_e-1|\le h/(2+h)$ is the load vector of nonnegative permitted face weights.
 
-**Proof.** Take a dual edge weighting $\phi$ whose sum on each permitted face is nonnegative. Call an edge red when $\phi_e<0$ and blue otherwise. For a red edge $uv$ with $\phi_{uv}=-w$, order the endpoints by their numbers of incident red edges. Divide those two numbers by $n$ to obtain $0<y\le x<1$, with $x$ at $u$. For an edge weighting whose sum on every permitted face is nonnegative, DLP [1, Proposition 3.2] gives $\mathrm{ch}_F^\phi(e)\ge0$ at every blue edge. The redistribution therefore spends at most its initial weight. Proposition 3.3 of [1] assumes $(d_1,d_2)\in(0,1]\times[0,1]$, (1), and a nonzero such weighting. It gives $\Delta_\phi(uv)/w\ge F$ for the total receipt $\Delta_\phi(uv)$, with $0<y\le x<1$ and $x+y\le1+d_2$. A red edge ensures the weighting is nonzero. A simple graph satisfying (1) has $d_1\ge1/n$. The decimal intercepts enter [1, Proposition 3.4], where DLP bound the function $F$ below. With $d=d_1+d_2$, $a=1-d_1$, and $z_+=\max(z,0)$, its normalized form is
+**Proof.** Take a dual edge weighting $\phi$ whose sum on each permitted face is nonnegative. First suppose $\phi_e\ne0$ for every edge $e$. Call an edge red when $\phi_e<0$ and blue otherwise. For a red edge $uv$ with $\phi_{uv}=-w$, order the endpoints by their numbers of incident red edges. Divide those two numbers by $n$ to obtain $0<y\le x<1$, with $x$ at $u$. For an edge weighting whose sum on every permitted face is nonnegative, DLP [1, Proposition 3.2] gives $\mathrm{ch}_F^\phi(e)\ge0$ at every blue edge. The redistribution therefore spends at most its initial weight. Proposition 3.3 of [1] assumes $(d_1,d_2)\in(0,1]\times[0,1]$, (1), and a covered weighting that is nonzero on every edge. It gives $\Delta_\phi(uv)/w\ge F$ for the total receipt $\Delta_\phi(uv)$, with $0<y\le x<1$ and $x+y\le1+d_2$. A simple graph satisfying (1) has $d_1\ge1/n$. The decimal intercepts enter [1, Proposition 3.4], where DLP bound the function $F$ below. With $d=d_1+d_2$, $a=1-d_1$, and $z_+=\max(z,0)$, its normalized form is
 $$
  F=\left(\frac1{2(1+d_2-x)}+\frac1{2y}-\frac1{2x}\right)(x-d)_+
     +\frac{(y-d)_+}{2(1+d_2-y)}+\frac{a-d}{2x}.
@@ -94,7 +94,12 @@ $$
  \sum_e b_e\phi_e\ge S-\rho\sum_e|\phi_e|
        =(1-\rho)S-2\rho M\ge0.
 $$
-Farkas' lemma gives $Aw=b$ with $w\ge0$. $\square$
+For an arbitrary covered weighting $\phi$ and any $\varepsilon>0$, DLP [1, Proposition 2.3] gives a covered weighting $\phi'\ge\phi$ that is nonzero on every edge and satisfies $\sum_e(\phi'_e-\phi_e)\le\varepsilon$. The preceding argument gives $\langle b,\phi'\rangle\ge0$. Since $0<b_e\le1+\rho$ and each increment is nonnegative,
+$$
+ 0\le\langle b,\phi'-\phi\rangle
+   \le (1+\rho)\sum_e(\phi'_e-\phi_e)\le(1+\rho)\varepsilon .
+$$
+Thus $\langle b,\phi\rangle\ge-(1+\rho)\varepsilon$. Letting $\varepsilon\downarrow0$ proves $\langle b,\phi\rangle\ge0$ for every dual weighting. Farkas' lemma gives $Aw=b$ with $w\ge0$. $\square$
 
 For comparison, numerical minimization at $\beta=137/500$ gives $\min H-4\approx 2.85\times10^{-4}$. Varying $\beta$ gives a numerical boundary near $0.27405249$ for this one-variable estimate, about $0.00005249$ above our certified intercept. An exact upper bound for this particular certificate follows by taking $r=46872/100000$: at $\beta=274053/10^6$ direct substitution gives $H(r)<4$. Both $\beta$-dependent terms decrease with $\beta$, so the one-variable bound fails at every larger value. As DLP observed after [1, Theorem 1.4], the graph intercept is already near $0.215$ for their first-order rule. The exact calculation above certifies the simultaneous increase in the missing-face intercept and the demand margin.
 

@@ -5,10 +5,10 @@
     "integral_en": {
       "pages": 15,
       "figures_on_pages": [
-        5,
+        6,
         9
       ],
-      "pdf_sha256": "a2231f91e75676c5eb1bb945be4fe37c03e79cb199c9069b568fdce3684a999a",
+      "pdf_sha256": "9ea47001b9893f88a3f5a1848df80526dc83bb79643a7badef3191800f276035",
       "overfull_boxes": 0,
       "missing_characters": 0
     },
@@ -18,7 +18,7 @@
         6,
         9
       ],
-      "pdf_sha256": "7ee91ef36c1351f3cbcd9235b9a05fc65f5d3e3bbf76ec697575e558cdd822b5",
+      "pdf_sha256": "f245a36cb6fa95c9d9484549aa98d77fc28f64252097f715ec370546dc1c80b8",
       "overfull_boxes": 0,
       "missing_characters": 0
     },
