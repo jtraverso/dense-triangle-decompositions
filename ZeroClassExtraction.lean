@@ -13,7 +13,7 @@ noncomputable section
 
 variable {V : Type} [Fintype V]
 
-private def edgeEdits (E F : Finset (Sym2 V)) : Finset (Sym2 V) :=
+def edgeEdits (E F : Finset (Sym2 V)) : Finset (Sym2 V) :=
   (E \ F) ∪ (F \ E)
 
 /-- Make the extracted blocks cliques, keep the graph on the remainder,

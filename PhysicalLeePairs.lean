@@ -14,7 +14,7 @@ noncomputable section
 
 variable {V : Type} [Fintype V]
 
-private def leeClassVertices (c : V → Fin 4) (i : Fin 4) : Finset V :=
+def leeClassVertices (c : V → Fin 4) (i : Fin 4) : Finset V :=
   univ.filter (fun v => c v = i)
 
 private theorem leeClassVertices_card (c : V → Fin 4) (i : Fin 4) :
