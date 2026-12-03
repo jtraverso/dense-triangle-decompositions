@@ -606,7 +606,11 @@ The author is deeply grateful to his wife María Paz and his children Lucas, Jua
 
 ## Use of artificial intelligence and computational tools
 
-ChatGPT and Codex (OpenAI) assisted with the Lean development, the review of calculations, and the preparation of this manuscript. Lean and mathlib checked the declarations listed in the formal companion [8]. Exact finite checks verified the layer certificates and the cyclic example. The author is responsible for the proofs, citations, code, and presentation.
+Claude, by Anthropic, and ChatGPT/Codex, by OpenAI, were used to explore and check arguments and to prepare the manuscript.
+
+The author remains responsible for the arguments, citations, code and presentation. No AI system is listed as an author.
+
+Lean and mathlib checked the declarations listed in the formal companion [8]. Exact finite checks verified the layer certificates and the cyclic example.
 
 ## References
 

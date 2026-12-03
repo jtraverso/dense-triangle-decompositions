@@ -17,4 +17,4 @@ Paper C continues the [series on triangle decompositions and combinatorial enume
 * [Reproduction instructions](03_reproducibility/README.md) · [SHA-256 inventory](04_integrity/SHA256SUMS)
 * [Citation metadata](CITATION.cff)
 
-The edition is identified by the tag `paper-c-v1.0`. [Series home](https://github.com/jtraverso/dense-triangle-decompositions)
+The corrected GitHub edition of Preprint 1.0 is identified by the tag `paper-c-v1.0-corrected`. It updates the disclosure on the use of AI tools. The original tag `paper-c-v1.0` identifies the files deposited under the DOI above. [Series home](https://github.com/jtraverso/dense-triangle-decompositions)

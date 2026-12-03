@@ -605,7 +605,11 @@ El autor agradece profundamente a su esposa María Paz y a sus hijos Lucas, Juan
 
 ## Uso de inteligencia artificial y herramientas computacionales
 
-ChatGPT y Codex (OpenAI) ayudaron en el desarrollo en Lean, la revisión de cálculos y la preparación del manuscrito. Lean y mathlib comprobaron las declaraciones enumeradas en el suplemento formal [8]. Comprobaciones finitas exactas verificaron los certificados de las capas y el ejemplo cíclico. El autor es responsable de las demostraciones, las citas, el código y la presentación.
+Se utilizaron Claude, de Anthropic, y ChatGPT/Codex, de OpenAI, para explorar y comprobar argumentos y preparar el manuscrito.
+
+El autor es responsable de los argumentos, las citas, el código y la presentación. Ningún sistema de IA figura como autor.
+
+Lean y mathlib comprobaron las declaraciones enumeradas en el suplemento formal [8]. Comprobaciones finitas exactas verificaron los certificados de las capas y el ejemplo cíclico.
 
 ## Referencias
 

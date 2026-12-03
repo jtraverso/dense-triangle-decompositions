@@ -7,3 +7,5 @@ The publication follows the five-directory structure of the author's earlier pap
 A public release tag identifies an immutable edition. Subsequent corrections receive a new patch version, beginning with v1.0.1.
 
 Paper C continues the same series. It uses the lattice and character from Paper A to find the exact Steiner triple system codegree threshold and describe the Lee obstruction. Its tag is `paper-c-v1.0`. The bilingual manuscripts and its separate Lean companion are under [RIGIDITY](preprints/RIGIDITY).
+
+The GitHub tag `paper-c-v1.0-corrected` updates the AI disclosure in both languages and retains the Preprint 1.0 label. The Zenodo deposit corresponds to the original tag.
