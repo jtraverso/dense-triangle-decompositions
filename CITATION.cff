@@ -23,3 +23,10 @@ references:
         given-names: "Juan Pablo"
     year: 2026
     doi: "10.5281/zenodo.24611007"
+  - type: article
+    title: "The exact Steiner triple system codegree threshold and stability of the Lee obstruction"
+    authors:
+      - family-names: "Traverso Gianini"
+        given-names: "Juan Pablo"
+    year: 2026
+    doi: "10.5281/zenodo.24788612"

@@ -23,6 +23,18 @@
         "es"
       ],
       "path": "preprints/ENTROPY"
+    },
+    {
+      "id": "RIGIDITY",
+      "title": "The exact Steiner triple system codegree threshold and stability of the Lee obstruction",
+      "title_es": "Umbral exacto de codegrado para los sistemas de ternas de Steiner y estabilidad de la obstrucción de Lee",
+      "doi": "10.5281/zenodo.24788612",
+      "edition": "1.0",
+      "tag": "paper-c-v1.0",
+      "languages": ["en", "es"],
+      "path": "preprints/RIGIDITY",
+      "formalization": "preprints/RIGIDITY/05_formalization",
+      "distribution": "archives/rigidity-preprint-1.0.zip"
     }
   ],
   "shared_formalization": "preprints/INTEGRAL/05_formalization/dense-triangle-lean-v1.0.zip"

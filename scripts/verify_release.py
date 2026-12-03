@@ -60,10 +60,10 @@ def check_historical_replay():
     print('PASS. All 504 historical R6 axiom reports match the frozen inventory.')
 
 def main():
-    for folder in [root,a,b]:
+    for folder in [a,b]:
         check_manifest(folder)
     check_historical_replay()
-    for en in sorted((root/'preprints').rglob('*_en.md')):
+    for en in sorted([*a.rglob('*_en.md'), *b.rglob('*_en.md')]):
         es = en.with_name(en.name.replace('_en.md','_es.md'))
         print(en.stem, 'matching display and inline expressions', *check_math(en,es))
     zip_path = a/'05_formalization/dense-triangle-lean-v1.0.zip'
@@ -83,12 +83,31 @@ def main():
         result=subprocess.check_output([sys.executable,'-B',str(checker),*args])
         require(json.loads(result)==json.loads(report.read_text()),'cycle partitions')
     with ZipFile(root/'archives/dense-triangle-decompositions-v1.0.zip') as z:
-        for name in z.namelist():
-            require(z.read(name)==(root/name).read_bytes(),name)
         listed=(root/'manifest_sha256.txt').read_text(encoding='utf8').splitlines()
-        wanted={line.split('  ',1)[1] for line in listed if not line.split('  ',1)[1].startswith('archives/')}
+        original={name: checksum for checksum, name in (line.split('  ',1) for line in listed)}
+        wanted={name for name in original if not name.startswith('archives/')}
         require(set(z.namelist())==wanted,'joint distribution inventory')
+        for name in wanted:
+            archived=z.read(name)
+            require(digest(archived)==original[name],name)
+            if name.startswith(('preprints/INTEGRAL/', 'preprints/ENTROPY/')):
+                require(archived==(root/name).read_bytes(),name)
+    for path in original.keys() - wanted:
+        require(digest((root/path).read_bytes())==original[path],path)
     print('PASS. Manifests, translated mathematics, cycle partitions, historical source identity and joint archive.')
+    c=root/'preprints/RIGIDITY'
+    if c.is_dir():
+        subprocess.run([sys.executable, str(c/'03_reproducibility/verify_release.py')], check=True)
+        archive=root/'archives/rigidity-preprint-1.0.zip'
+        checksum, name=(archive.with_suffix('.zip.sha256')).read_text().split()
+        require(name==archive.name and digest(archive.read_bytes())==checksum,archive.name)
+        with ZipFile(archive) as z:
+            members={path.relative_to(root).as_posix():path for path in c.rglob('*') if path.is_file()}
+            require(len(z.namelist())==len(members) and set(z.namelist())==members.keys(),
+                    'Paper C distribution inventory')
+            for member, path in members.items():
+                require(z.read(member)==path.read_bytes(),member)
+        print('PASS. Paper C archive matches the bilingual edition.')
 
 if __name__=='__main__':
     main()

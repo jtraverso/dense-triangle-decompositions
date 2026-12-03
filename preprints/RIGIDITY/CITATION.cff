@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite Paper C as a preprint."
+title: "The exact Steiner triple system codegree threshold and stability of the Lee obstruction"
+authors:
+  - family-names: "Traverso Gianini"
+    given-names: "Juan Pablo"
+    orcid: "https://orcid.org/0009-0003-6068-4096"
+type: software
+version: "1.0"
+date-released: 2026-12-03
+doi: "10.5281/zenodo.24788612"
+repository-code: "https://github.com/jtraverso/dense-triangle-decompositions/tree/paper-c-v1.0/preprints/RIGIDITY"
+preferred-citation:
+  type: unpublished
+  title: "The exact Steiner triple system codegree threshold and stability of the Lee obstruction"
+  authors:
+    - family-names: "Traverso Gianini"
+      given-names: "Juan Pablo"
+      orcid: "https://orcid.org/0009-0003-6068-4096"
+  year: 2026
+  doi: "10.5281/zenodo.24788612"
