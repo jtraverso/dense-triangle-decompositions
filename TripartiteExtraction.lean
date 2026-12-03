@@ -24,16 +24,16 @@ omit [Fintype V] in
 private theorem mem_remainder {W : Finset V} {f : V → Option ℕ} {v : V} :
     v ∈ tripartiteRemainder W f ↔ v ∈ W ∧ f v = none := mem_filter
 
-private def adjacentPairs (G : SimpleGraph V) (X Y : Finset V) : Finset (V × V) :=
+def adjacentPairs (G : SimpleGraph V) (X Y : Finset V) : Finset (V × V) :=
   (X ×ˢ Y).filter fun p => G.Adj p.1 p.2
 
-private def partitionTarget (G : SimpleGraph V) (X Y : Finset V)
+def partitionTarget (G : SimpleGraph V) (X Y : Finset V)
     (f g : V → Option ℕ) : Finset (V × V) :=
   (X ×ˢ Y).filter fun p =>
     (f p.1 = none ∧ g p.2 = none ∧ G.Adj p.1 p.2) ∨
       ∃ j : ℕ, f p.1 = some j ∧ g p.2 = some j
 
-private def pairDifference (P Q : Finset (V × V)) : Finset (V × V) :=
+def pairDifference (P Q : Finset (V × V)) : Finset (V × V) :=
   (P \ Q) ∪ (Q \ P)
 
 /-- Pairs changed to complete equally numbered blocks and preserve the
