@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PaperCChallenge",
+  "solution_module": "PaperCSolution",
+  "theorem_names": [
+    "DLP.PaperC.paperC_exact_sts_codegree_threshold",
+    "DLP.PaperC.paperC_complete_sts_face_stability",
+    "DLP.PaperC.paperC_complete_sts_maximal_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

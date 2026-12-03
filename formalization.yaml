@@ -1,0 +1,61 @@
+version: v0.4
+project:
+  name: The exact Steiner triple system codegree threshold and stability of the Lee obstruction
+  description: >-
+    The exact minimum pair codegree forcing a Steiner triple system at sufficiently large
+    admissible orders, quantitative edit stability near the threshold, and characterization
+    of the inclusion-maximal obstruction in that range.
+  authors: [Juan Pablo Traverso Gianini]
+  responsible_maintainers: [Juan Pablo Traverso Gianini]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: [05B07, 05B30, 05C35, 05C70]
+sources:
+  - title: The exact Steiner triple system codegree threshold and stability of the Lee obstruction
+    authors: [Juan Pablo Traverso Gianini]
+    type: preprint
+    id: https://github.com/jtraverso/dense-triangle-decompositions/blob/efe68b53d1ee6f44586161f16f806c221000fb16/preprints/RIGIDITY/01_manuscript/rigidity_en.pdf
+    location: Theorems 1.1 and 1.2 and Corollary 1.3
+    relationship: formalizes
+    author_endorsement: participated
+status:
+  scope: Three complete-skeleton declarations from the corrected Preprint 1.0.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: [ChatGPT/Codex (OpenAI), Claude (Anthropic)]
+      framework: Author-directed mathematical research and formal verification
+      tool_setup: Lean 4 and pinned Mathlib
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: not tracked
+      prompting_notes: The author records use of these tools to explore and check arguments and prepare the manuscript.
+  spend_usd: not tracked
+fidelity:
+  divergences: >-
+    The registry scope comprises the three complete-skeleton results. The published companion
+    contains further declarations for the mixed-skeleton and repair results.
+review:
+  status: agent-reviewed
+  reviewers: [OpenAI Codex]
+  notes: Statement correspondence and archived build evidence are documented in the preprint companion.
+alignment:
+  namespace: DLP.PaperC
+  statements:
+    - source: Theorem 1.1
+      lean: DLP.PaperC.paperC_exact_sts_codegree_threshold
+      module: PaperCChallenge
+      status: proved
+    - source: Theorem 1.2
+      lean: DLP.PaperC.paperC_complete_sts_face_stability
+      module: PaperCChallenge
+      status: proved
+    - source: Corollary 1.3
+      lean: DLP.PaperC.paperC_complete_sts_maximal_obstruction
+      module: PaperCChallenge
+      status: proved
