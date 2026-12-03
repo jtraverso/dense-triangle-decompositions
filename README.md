@@ -4,7 +4,7 @@
 
 Paper A determines when a dense graph admits a decomposition using a prescribed family of triangles. It gives a lattice criterion and identifies the single possible additional parity obstruction. Paper B counts the decompositions of a compatible host through the maximum entropy of its permitted fractional decompositions. The two papers share one Lean source archive.
 
-Paper C determines the exact minimum codegree that forces a Steiner triple system at sufficiently large admissible orders. It proves stability of the Lee obstruction and gives decomposition criteria for the resulting block models. [Paper C and its Lean companion](preprints/RIGIDITY) · [10.5281/zenodo.24788612](https://doi.org/10.5281/zenodo.24788612)
+Paper C determines the exact minimum codegree that forces a Steiner triple system at sufficiently large admissible orders. It proves stability of the Lee obstruction and gives decomposition criteria for the resulting block models. [Paper C and its Lean companion](preprints/RIGIDITY) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.steiner-triple-system-lee-obstruction) · [10.5281/zenodo.24788612](https://doi.org/10.5281/zenodo.24788612)
 
 | Document | Language | Markdown | LaTeX | PDF |
 | --- | --- | --- | --- | --- |
