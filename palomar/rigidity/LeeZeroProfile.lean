@@ -17,7 +17,7 @@ noncomputable section
 
 variable {V : Type} [Fintype V]
 
-private def leeData_of_host (C : Complex V) (c : V → Fin 4)
+def leeData_of_host (C : Complex V) (c : V → Fin 4)
     (hface : ∀ T ∈ C.faces, (∑ w ∈ T, color (c w)) ≠ 0)
     (D M : ℕ) (hclass : ∀ i, 4 * D + 1 < Fintype.card (ColourClass c i))
     (hD : ∀ u, Fintype.card V - (C.nbrs u).card ≤ D)
