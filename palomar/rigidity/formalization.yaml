@@ -57,9 +57,9 @@ alignment:
   statements:
     - source: "Paper C, Theorem 1.1"
       lean: "DLP.PaperC.Palomar.paperC_exact_sts_codegree_threshold"
-      module: "Solution"
+      module: "RigiditySolution"
       status: "proved"
     - source: "Paper C, Theorem 1.2"
       lean: "DLP.PaperC.Palomar.paperC_complete_sts_face_stability"
-      module: "Solution"
+      module: "RigiditySolution"
       status: "proved"

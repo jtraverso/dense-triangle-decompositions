@@ -1,6 +1,6 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "RigidityChallenge",
+  "solution_module": "RigiditySolution",
   "theorem_names": [
     "DLP.PaperC.Palomar.paperC_exact_sts_codegree_threshold",
     "DLP.PaperC.Palomar.paperC_complete_sts_face_stability"
