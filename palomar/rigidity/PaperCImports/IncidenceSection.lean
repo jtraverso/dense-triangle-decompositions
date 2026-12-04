@@ -5,7 +5,7 @@ Authors: Juan Pablo Traverso Gianini
 -/
 module
 
-public import RequestProject.TypedTriangle.IncidenceImage
+public import PaperCImports.IncidenceImage
 
 @[expose] public section
 

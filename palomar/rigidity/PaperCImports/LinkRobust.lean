@@ -5,8 +5,8 @@ Authors: Juan Pablo Traverso Gianini
 -/
 module
 
-public import RequestProject.TypedTriangle.LinkStar
-public import RequestProject.TypedTriangle.CompositeHinge
+public import PaperCImports.LinkStar
+public import PaperCImports.CompositeHinge
 public import RequestProject.TypedTriangle.Packing
 
 @[expose] public section

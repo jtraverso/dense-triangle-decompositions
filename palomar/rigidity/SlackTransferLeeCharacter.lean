@@ -2,7 +2,7 @@ module
 
 public import LeeLift
 public import DLP.Trades
-public import RequestProject.TypedTriangle.LinkRobust
+public import PaperCImports.LinkRobust
 
 @[expose] public section
 

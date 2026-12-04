@@ -5,7 +5,7 @@ Authors: Juan Pablo Traverso Gianini
 -/
 module
 
-public import RequestProject.TypedTriangle.IncidenceSection
+public import PaperCImports.IncidenceSection
 public import RequestProject.TypedTriangle.Lattice
 
 @[expose] public section
