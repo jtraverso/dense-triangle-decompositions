@@ -1,0 +1,65 @@
+version: "v0.4"
+project:
+  name: "The exact Steiner triple system codegree threshold and stability of the Lee obstruction"
+  description: "Lean formalization of the exact minimum pair-codegree threshold for a spanning Steiner triple system and the quantitative stability of the Lee obstruction on the complete skeleton."
+  authors: ["Juan Pablo Traverso Gianini"]
+  responsible_maintainers: ["Juan Pablo Traverso Gianini"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05B07", "05C65", "05C70"]
+sources:
+  - title: "The exact Steiner triple system codegree threshold and stability of the Lee obstruction"
+    authors: ["Juan Pablo Traverso Gianini"]
+    id: "doi:10.5281/zenodo.24788612"
+    type: "preprint"
+    location: "Preprint 1.0, Theorems 1.1 and 1.2"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "Towards a high-dimensional Dirac's theorem"
+    authors: ["Hyunwoo Lee"]
+    id: "doi:10.1137/24M1659509"
+    type: "article"
+    location: "Proposition 1.7, four-class construction"
+    relationship: "adapts"
+  - title: "Triangle decompositions of two-dimensional simplicial complexes"
+    authors: ["Michelle Delcourt", "Thomas Lesgourgues", "Luke Postle"]
+    id: "doi:10.48550/arXiv.2611.28360"
+    type: "preprint"
+    location: "Corollary 1.6, asymptotic codegree bound"
+    relationship: "background"
+related_formalizations:
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1"
+    relationship: "builds-on"
+    note: "Paper A provides the integral existence criterion and the lattice character used in Paper C."
+status:
+  scope: "The exact complete-skeleton threshold and face-edit stability of Paper C."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT/Codex (OpenAI)"]
+      framework: "Codex (OpenAI)"
+      tool_setup: "Lean 4, pinned Mathlib, and the archived Paper C proofs and axiom audit."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Local Windows machine and GitHub-hosted Linux runners"
+review:
+  status: "agent-reviewed"
+  reviewers: ["ChatGPT/Codex (OpenAI)", "Claude (Anthropic)"]
+  notes: "Codex assisted with the formalization and checked the submission interface. The author also used Claude to review the manuscripts and verification evidence, as recorded in the public disclosure."
+alignment:
+  namespace: "DLP.PaperC.Palomar"
+  statements:
+    - source: "Paper C, Theorem 1.1"
+      lean: "DLP.PaperC.Palomar.paperC_exact_sts_codegree_threshold"
+      module: "Solution"
+      status: "proved"
+    - source: "Paper C, Theorem 1.2"
+      lean: "DLP.PaperC.Palomar.paperC_complete_sts_face_stability"
+      module: "Solution"
+      status: "proved"

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DLP.PaperC.Palomar.paperC_exact_sts_codegree_threshold",
+    "DLP.PaperC.Palomar.paperC_complete_sts_face_stability"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
