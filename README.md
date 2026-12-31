@@ -6,7 +6,7 @@ Paper A determines when a dense graph admits a decomposition using a prescribed 
 
 Paper C determines the exact minimum codegree that forces a Steiner triple system at sufficiently large admissible orders. It proves stability of the Lee obstruction and gives decomposition criteria for the resulting block models. [Paper C and its Lean companion](preprints/RIGIDITY) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.steiner-triple-system-lee-obstruction) · [10.5281/zenodo.24788612](https://doi.org/10.5281/zenodo.24788612)
 
-[Paper D](preprints/DEMAND) determines how far the edge demands may vary independently in a fractional triangle decomposition. The best linear coefficient valid for all positive slacks is 1/3. As the slack tends to zero, the optimal radius divided by the slack tends to 1/2. Section 8 evaluates the change in maximum entropy under a prescription, continuing Paper B. [Release](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/paper-d-v1.0) · [10.5281/zenodo.25852581](https://doi.org/10.5281/zenodo.25852581)
+[Paper D](preprints/DEMAND) determines how far the edge demands may vary independently in a fractional triangle decomposition. The best linear coefficient valid for all positive slacks is 1/3. As the slack tends to zero, the optimal radius divided by the slack tends to 1/2. Section 8 evaluates the change in maximum entropy under a prescription, continuing Paper B. [Release](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/paper-d-v1.0) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.fractional-triangle-decomposition-demands) · [10.5281/zenodo.25852581](https://doi.org/10.5281/zenodo.25852581)
 
 | Document | Language | Markdown | LaTeX | PDF |
 | --- | --- | --- | --- | --- |

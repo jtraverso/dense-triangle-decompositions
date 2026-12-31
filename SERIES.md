@@ -10,6 +10,6 @@ Paper C continues the same series. It uses the lattice and character from Paper 
 
 The GitHub tag `paper-c-v1.0-corrected` updates the AI disclosure in both languages and retains the Preprint 1.0 label. The Zenodo deposit corresponds to the original tag.
 
-[Paper D](preprints/DEMAND) studies independent edge demands in the fractional problem. Two cut constructions give different sharp coefficients. Section 8 returns to the fractional entropy program of Paper B and evaluates the cost of a prescribed packing. The English and Spanish editions and the [Lean companion](preprints/DEMAND/05_formalization) are under DEMAND.
+[Paper D](preprints/DEMAND) ([alphaXiv](https://www.alphaxiv.org/abs/2612.fractional-triangle-decomposition-demands)) studies independent edge demands in the fractional problem. Two cut constructions give different sharp coefficients. Section 8 returns to the fractional entropy program of Paper B and evaluates the cost of a prescribed packing. The English and Spanish editions and the [Lean companion](preprints/DEMAND/05_formalization) are under DEMAND.
 
 The tag `paper-d-v1.0` identifies both editions of Paper D and the source package archived at [10.5281/zenodo.25852581](https://doi.org/10.5281/zenodo.25852581).
