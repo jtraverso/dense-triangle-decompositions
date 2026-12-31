@@ -95,19 +95,21 @@ def main():
     for path in original.keys() - wanted:
         require(digest((root/path).read_bytes())==original[path],path)
     print('PASS. Manifests, translated mathematics, cycle partitions, historical source identity and joint archive.')
-    c=root/'preprints/RIGIDITY'
-    if c.is_dir():
-        subprocess.run([sys.executable, str(c/'03_reproducibility/verify_release.py')], check=True)
-        archive=root/'archives/rigidity-preprint-1.0.zip'
+    for label, folder, stem in [('C','RIGIDITY','rigidity'), ('D','DEMAND','demand')]:
+        paper=root/'preprints'/folder
+        require(paper.is_dir(),folder)
+        subprocess.run([sys.executable, '-B', str(paper/'03_reproducibility/verify_release.py')], check=True)
+        archive=root/'archives'/f'{stem}-preprint-1.0.zip'
         checksum, name=(archive.with_suffix('.zip.sha256')).read_text().split()
         require(name==archive.name and digest(archive.read_bytes())==checksum,archive.name)
         with ZipFile(archive) as z:
-            members={path.relative_to(root).as_posix():path for path in c.rglob('*') if path.is_file()}
+            members={path.relative_to(root).as_posix():path for path in paper.rglob('*')
+                     if path.is_file() and '__pycache__' not in path.parts}
             require(len(z.namelist())==len(members) and set(z.namelist())==members.keys(),
-                    'Paper C distribution inventory')
+                    f'Paper {label} distribution inventory')
             for member, path in members.items():
                 require(z.read(member)==path.read_bytes(),member)
-        print('PASS. Paper C archive matches the bilingual edition.')
+        print(f'PASS. Paper {label} archive matches the edition.')
 
 if __name__=='__main__':
     main()

@@ -36,6 +36,18 @@
       "path": "preprints/RIGIDITY",
       "formalization": "preprints/RIGIDITY/05_formalization",
       "distribution": "archives/rigidity-preprint-1.0.zip"
+    },
+    {
+      "id": "DEMAND",
+      "title_es": "Cotas óptimas de demanda para descomposiciones fraccionales en triángulos de complejos simpliciales densos",
+      "tag": "paper-d-v1.0",
+      "doi": "10.5281/zenodo.25852581",
+      "title": "Sharp demand bounds for fractional triangle decompositions in dense simplicial complexes",
+      "edition": "1.0",
+      "languages": ["en", "es"],
+      "path": "preprints/DEMAND",
+      "formalization": "preprints/DEMAND/05_formalization",
+      "distribution": "archives/demand-preprint-1.0.zip"
     }
   ],
   "shared_formalization": "preprints/INTEGRAL/05_formalization/dense-triangle-lean-v1.0.zip"

@@ -6,6 +6,6 @@
 | 02_validation | Mathematical, source, editorial and typesetting records |
 | 03_reproducibility | Instructions and supporting scripts |
 | 04_integrity | SHA-256 inventory of the paper directory |
-| 05_formalization | Shared companion and Lean archive under INTEGRAL, pointer under ENTROPY and separate companion and sources under RIGIDITY |
+| 05_formalization | Shared companion and Lean archive under INTEGRAL, pointer under ENTROPY and separate companions and sources under RIGIDITY and DEMAND |
 
-The publication directory holds the joint release audit for A and B. The archives directory holds their joint distribution and the separate distribution for C, each with a checksum. The root manifest records the joint v1.0 edition. Paper C has a separate manifest under RIGIDITY.
+The publication directory holds the joint audit for A and B. The archives directory holds the joint A–B distribution and separate distributions for C and D, each with a checksum. The root manifest records the files of the original joint edition at tag v1.0. The series index and navigation files have since changed. For a current checkout, use the verification script under scripts. It checks the individual paper inventories and all three archives. Papers C and D each have their own audit and manifest in their five-directory trees.

@@ -3,4 +3,12 @@ __pycache__/
 .lake/
 *.aux
 *.log
+!preprints/RIGIDITY/02_validation/typesetting.log
+!preprints/RIGIDITY/02_validation/typesetting-es.log
+!preprints/RIGIDITY/05_formalization/evidence/rebuild.log
+!preprints/RIGIDITY/05_formalization/evidence/complete-order-arithmetic.log
+!preprints/DEMAND/02_validation/typesetting.log
+!preprints/DEMAND/02_validation/typesetting-es.log
+!preprints/DEMAND/05_formalization/evidence/PaperD.log
+!preprints/DEMAND/05_formalization/evidence/build.log
 *.out

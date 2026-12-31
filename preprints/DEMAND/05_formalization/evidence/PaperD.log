@@ -1,0 +1,91 @@
+DLP.LiuBridge.Global.best_explicit_box {σ : ℝ} (hs : 0 < σ) (hu : σ < 1) :
+  DLP.LiuBridge.BoxRadius σ (Max.max (σ / 3) (174 * σ / (500 + 201 * σ)))
+'DLP.LiuBridge.Global.best_explicit_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.Global.optimal_linear : InfSet.sInf ((fun s => DLP.LiuBridge.radius s / s) '' Set.Ioo 0 1) = 1 / 3
+'DLP.LiuBridge.Global.optimal_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.Global.crossover {σ : ℝ} (hs : 0 < σ) :
+  (σ / 3 < 174 * σ / (500 + 201 * σ) ↔ σ < 22 / 201) ∧ (σ / 3 = 174 * σ / (500 + 201 * σ) ↔ σ = 22 / 201)
+'DLP.LiuBridge.Global.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.universal_half :
+  Filter.Tendsto (fun s => DLP.LiuBridge.radius s / s) (nhdsWithin 0 (Set.Ioi 0)) (nhds (1 / 2))
+'DLP.LiuBridge.universal_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.Global.effective_half {c : ℝ} (hc : 0 ≤ c) (hc' : c < 1 / 2) :
+  0 < DLP.LiuBridge.Global.smallSlack c ∧
+    ∀ (σ : ℝ), 0 ≤ σ → σ ≤ DLP.LiuBridge.Global.smallSlack c → DLP.LiuBridge.BoxRadius σ (c * σ)
+'DLP.LiuBridge.Global.effective_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.fractional_sts_eq : DLP.Published.fractionalSTSLowerEnvelope = 2 / 3
+'DLP.LiuBridge.fractional_sts_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.R10.mixed_optimum.{u_1} {V : Type u_1} [Fintype V] (C : DLP.Complex V) {d₁ d₂ σ : ℝ} (hC : C.Dense d₁ d₂)
+  (h₁ : 0 ≤ d₁) (h₂ : 0 ≤ d₂) (hσ : 0 < σ) (hσ1 : σ ≤ 1) (hn : 0 < Fintype.card V)
+  (hregion : 4 * d₁ + 3 * d₂ ≤ 1 - 4 * σ) :
+  ∃ x p,
+    (∀ (e : DLP.R10.UnorderedEdge C), ∑ t, DLP.R10.unorderedMatrix C e t * x t = 1) ∧
+      (∀ (y : DLP.ComplexIncidence.Face C → ℝ),
+          (∀ (t : DLP.ComplexIncidence.Face C), 0 ≤ y t) →
+            (∀ (e : DLP.R10.UnorderedEdge C), ∑ t, DLP.R10.unorderedMatrix C e t * y t = 1) →
+              ∑ t, (y t).negMulLog ≤ ∑ t, (x t).negMulLog) ∧
+        (∀ (t : DLP.ComplexIncidence.Face C), Real.log (C.order * x t) = ∑ e, DLP.R10.unorderedMatrix C e t * p e) ∧
+          (∀ (t : DLP.ComplexIncidence.Face C),
+              Real.exp (-6 * DLP.R10.mixed_uniformPotentialBound (9 / σ) (DLP.R10.globalPotentialFactor σ)) / C.order ≤
+                  x t ∧
+                x t ≤
+                  Real.exp (3 * DLP.R10.mixed_uniformPotentialBound (9 / σ) (DLP.R10.globalPotentialFactor σ)) /
+                    C.order) ∧
+            ∀ (e : DLP.R10.UnorderedEdge C),
+              |p e| ≤ 2 * DLP.R10.mixed_uniformPotentialBound (9 / σ) (DLP.R10.globalPotentialFactor σ)
+'DLP.R10.mixed_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.R10.mixed_count_upper.{u_1} {V : Type u_1} [Fintype V] (C : DLP.Complex V) {d₁ d₂ σ : ℝ} (hC : C.Dense d₁ d₂)
+  (h₁ : 0 ≤ d₁) (h₂ : 0 ≤ d₂) (hσ : 0 < σ) (hn : 0 < Fintype.card V) (hregion : 4 * d₁ + 3 * d₂ ≤ 1 - σ) :
+  have W := Real.exp (3 * DLP.R10.mixed_uniformPotentialBound (9 / (σ / 4)) (DLP.R10.globalPotentialFactor (σ / 4)));
+  ∃ x,
+    (∀ (t : DLP.ComplexIncidence.Face C), 0 < x t ∧ x t ≤ W / C.order) ∧
+      (∀ (e : DLP.R10.UnorderedEdge C), ∑ t, DLP.R10.unorderedMatrix C e t * x t = 1) ∧
+        (∀ (y : DLP.ComplexIncidence.Face C → ℝ),
+            (∀ (t : DLP.ComplexIncidence.Face C), 0 ≤ y t) →
+              (∀ (e : DLP.R10.UnorderedEdge C), ∑ t, DLP.R10.unorderedMatrix C e t * y t = 1) →
+                ∑ t, (y t).negMulLog ≤ ∑ t, (x t).negMulLog) ∧
+          ↑(DLP.R10.exactDesigns C).card ≤
+            Real.exp (∑ t, (x t).negMulLog + ↑C.graph.edgeFinset.card * ((-2 + Real.pi * √(W / C.order)) / 3))
+'DLP.R10.mixed_count_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.Prescription.packing_response {V : Type} [Fintype V] [Nonempty V] (C : DLP.Complex V) {d₁ d₂ σ Δ : ℝ}
+  (hd : C.Dense d₁ d₂) (h₁ : 0 ≤ d₁) (h₂ : 0 ≤ d₂) (hs : 0 < σ) (hr : 4 * d₁ + 3 * d₂ ≤ 1 - σ)
+  (P : Finset (DLP.ComplexIncidence.Face C)) (hP : DLP.Prescription.Packing P)
+  (hΔ : ∀ (v : V), ↑{e ∈ DLP.Prescription.used P | v ∈ e}.card ≤ Δ)
+  (hsparse : Δ ≤ DLP.Prescription.radius σ * C.order) :
+  ∃ w p y,
+    DLP.Prescription.Optimum C w ∧
+      DLP.Prescription.Optimum (DLP.Prescription.residual P) p ∧
+        DLP.Prescription.normal (DLP.Prescription.residual P) (DLP.R10.restrictFaceWeights ⋯ w) y =
+            DLP.Prescription.defect P w ∧
+          Function.Injective (DLP.Prescription.normal (DLP.Prescription.residual P) (DLP.R10.restrictFaceWeights ⋯ w)) ∧
+            |DLP.Prescription.phi p - DLP.Prescription.phi w - ∑ t ∈ P, Real.log (w t) -
+                  (3 * ↑P.card - DLP.Prescription.lost P w - (∑ i, DLP.Prescription.defect P w i * y i) / 2)| ≤
+              DLP.Prescription.remainder σ * Δ / C.order ^ 2 * ∑ v, DLP.Prescription.loss P v ^ 2
+'DLP.Prescription.packing_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.Extensions.demand_optimum {V : Type} [Fintype V] [Nonempty V] (C : DLP.Complex V) {d₁ d₂ σ ρ : ℝ}
+  (hd : C.Dense d₁ d₂) (h₁ : 0 ≤ d₁) (h₂ : 0 ≤ d₂) (hs : 0 < σ) (hreg : 4 * d₁ + 3 * d₂ ≤ 1 - σ) (hρ : 0 ≤ ρ)
+  (hh : ρ < DLP.LiuBridge.clippedRadius σ) (b : DLP.R10.UnorderedEdge C → ℝ)
+  (hb : ∀ (e : DLP.R10.UnorderedEdge C), |b e - 1| ≤ ρ) :
+  have U := DLP.Extensions.potentialBound σ ρ;
+  ∃ x p,
+    (∀ (t : DLP.ComplexIncidence.Face C), 0 < x t) ∧
+      (∀ (e : DLP.R10.UnorderedEdge C), ∑ t, DLP.R10.unorderedMatrix C e t * x t = b e) ∧
+        (∀ (y : DLP.ComplexIncidence.Face C → ℝ),
+            (∀ (t : DLP.ComplexIncidence.Face C), 0 ≤ y t) →
+              (∀ (e : DLP.R10.UnorderedEdge C), ∑ t, DLP.R10.unorderedMatrix C e t * y t = b e) →
+                DLP.Prescription.entropy y ≤ DLP.Prescription.entropy x) ∧
+          (∀ (t : DLP.ComplexIncidence.Face C),
+              Real.log (C.order * x t) = Response.pull (DLP.R10.unorderedMatrix C) p t) ∧
+            (∀ (t : DLP.ComplexIncidence.Face C),
+                2 * Real.exp (-6 * U - 3 * Real.log 4) / C.order ≤ x t ∧ x t ≤ 2 * Real.exp (3 * U) / C.order) ∧
+              ∀ (e : DLP.R10.UnorderedEdge C), |p e| ≤ 2 * |U| + Real.log 4 + Real.log 2
+'DLP.Extensions.demand_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.Global.best_explicit_lower {σ : ℝ} (hs : 0 < σ) (hu : σ < 1) :
+  Max.max (σ / 3) (174 * σ / (500 + 201 * σ)) ≤ DLP.LiuBridge.radius σ
+'DLP.LiuBridge.Global.best_explicit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.Global.ratio_at_one :
+  Filter.Tendsto (fun s => DLP.LiuBridge.radius s / s) (nhdsWithin 1 (Set.Iio 1)) (nhds (1 / 3))
+'DLP.LiuBridge.Global.ratio_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+DLP.LiuBridge.Global.radius_bounds {σ : ℝ} (hs : 0 < σ) (hu : σ < 1) :
+  σ / 3 ≤ DLP.LiuBridge.radius σ ∧ DLP.LiuBridge.radius σ ≤ 1 / 3
+'DLP.LiuBridge.Global.radius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

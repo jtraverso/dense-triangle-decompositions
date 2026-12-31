@@ -1,0 +1,2 @@
+'DLP.PaperC.complete_forcing_order_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperC.complete_stability_order_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]

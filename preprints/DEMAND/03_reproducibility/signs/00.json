@@ -1,0 +1,46 @@
+{
+  "schema": 5,
+  "kind": "polynomial_nonneg",
+  "solver_free": true,
+  "note_key": "cert.note.polynomial_nonneg",
+  "note_args": {},
+  "note": "A polynomial >= 0 on a box, cut by a region: Bernstein coefficients on every leaf of a subdivision, with constant multipliers of the region's conditions -- or the point where it is negative.",
+  "provenance": {
+    "certo_version": "0.41.0",
+    "created": "2026-12-30T13:44:33+00:00",
+    "spec_path": "signs.py",
+    "spec_sha256": "617b12b7b2acc6f7f250a159f73a19bd92116e8b2a169efa547b2a664fc78de8"
+  },
+  "payload": {
+    "parameters": [
+      "s",
+      "t",
+      "z"
+    ],
+    "poly": {
+      "0 0 0": "9997/30000",
+      "0 1 0": "-1/3",
+      "1 0 0": "-1/3",
+      "1 1 0": "1/3",
+      "0 0 2": "-1"
+    },
+    "box": {
+      "s": [
+        "1/5",
+        "3/10"
+      ],
+      "t": [
+        "0",
+        "1/4"
+      ],
+      "z": [
+        "1/5",
+        "2/5"
+      ]
+    },
+    "region": {},
+    "title": "O7 leaf 0",
+    "holds": true,
+    "tree": null
+  }
+}

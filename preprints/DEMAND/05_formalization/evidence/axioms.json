@@ -1,0 +1,67 @@
+{
+  "DLP.LiuBridge.Global.best_explicit_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.Global.optimal_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.Global.crossover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.universal_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.Global.effective_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.fractional_sts_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.R10.mixed_optimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.R10.mixed_count_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.Prescription.packing_response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.Extensions.demand_optimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.Global.best_explicit_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.Global.ratio_at_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "DLP.LiuBridge.Global.radius_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
