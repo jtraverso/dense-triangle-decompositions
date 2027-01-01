@@ -8,7 +8,7 @@ Paper C determines the exact minimum codegree that forces a Steiner triple syste
 
 [Paper D](preprints/DEMAND) determines how far the edge demands may vary independently in a fractional triangle decomposition. The best linear coefficient valid for all positive slacks is 1/3. As the slack tends to zero, the optimal radius divided by the slack tends to 1/2. Section 8 evaluates the change in maximum entropy under a prescription, continuing Paper B. [Release](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/paper-d-v1.0) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.fractional-triangle-decomposition-demands) · [10.5281/zenodo.25852581](https://doi.org/10.5281/zenodo.25852581)
 
-[Paper E](preprints/CUT) counts decompositions into permitted triangles when the minimum degree falls slightly below three quarters of the order and every cut stays a fixed distance below the maximum. The error in the logarithm is subquadratic. [Release](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/paper-e-v1.0) · [10.5281/zenodo.25878152](https://doi.org/10.5281/zenodo.25878152)
+[Paper E](preprints/CUT) counts decompositions into permitted triangles when the minimum degree falls slightly below three quarters of the order and every cut stays a fixed distance below the maximum. The error in the logarithm is subquadratic. [Release](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/paper-e-v1.0) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2701.permitted-triangle-decompositions-cut-condition) · [10.5281/zenodo.25878152](https://doi.org/10.5281/zenodo.25878152)
 
 | Document | Language | Markdown | LaTeX | PDF |
 | --- | --- | --- | --- | --- |
