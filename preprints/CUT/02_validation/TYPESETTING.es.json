@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "language": "es-CL",
+  "sha256": {
+    "md": "f91e91a1bc899284889b1c6c605fc309214b60af6045cd6f9c6d9c174415d516",
+    "tex": "73cb45fbd847deaca5a25409a30fae2ff7146ebc0614f42469b47538fd468c3c",
+    "pdf": "f77d24281e267dc3dcca211233b060208b5f13664320f666b7c213faf576361e"
+  },
+  "pages": 22,
+  "fonts_embedded": 17,
+  "missing_glyphs": 0,
+  "overfull_boxes": 0,
+  "undefined_references": 0,
+  "numbered_equations": 29,
+  "display_blocks": 83,
+  "inline_math_occurrences": 897,
+  "tables": 2,
+  "figures": 2,
+  "reference_entries": 15,
+  "distinct_uri_destinations_matching_source": 23,
+  "engine": "XeLaTeX, TeX Live 2026, three passes",
+  "verdict": "PASS"
+}

@@ -1,0 +1,4 @@
+OK: 3-cycle, 1 signed occurrences, 9 fixed and 24 mixed hinge combinations, private/off/on = (15, 5, 6)
+OK: 6-cycle, 4 signed occurrences, 9 fixed and 24 mixed hinge combinations, private/off/on = (99, 33, 35)
+OK: 9-cycle, 25 signed occurrences, 9 fixed and 24 mixed hinge combinations, private/off/on = (804, 268, 271)
+OK: 12-cycle, 50 signed occurrences, 9 fixed and 24 mixed hinge combinations, private/off/on = (1647, 549, 553)

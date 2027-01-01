@@ -1,0 +1,44 @@
+{
+  "edition": "1.0",
+  "series": "Triangle decompositions in dense simplicial complexes",
+  "paper": "E",
+  "id": "CUT",
+  "formal_status": "PASS",
+  "module_count": 682,
+  "entry_point_reports": 72,
+  "inventory_sha256": "c5628a2100029b78b4ee85ee62c6ad4f0aacd1fc6d12000441cf3f83a3dde6b1",
+  "manuscripts": {
+    "en": {
+      "md": "e89ee7dce36b47d6381fe3f4f21b3c89d53a6a7043d409cd448c534b783ce8dd",
+      "tex": "bee8a2aee09d7a567232f586c21891413b3bf5451f0e0addcbb3a3a64a326aa9",
+      "pdf": "ec03a4ec8864991ba32711019464220bcf78d8b79fd46cbd521fdbe423da14a2"
+    },
+    "es": {
+      "md": "f91e91a1bc899284889b1c6c605fc309214b60af6045cd6f9c6d9c174415d516",
+      "tex": "73cb45fbd847deaca5a25409a30fae2ff7146ebc0614f42469b47538fd468c3c",
+      "pdf": "f77d24281e267dc3dcca211233b060208b5f13664320f666b7c213faf576361e"
+    }
+  },
+  "dependencies": {
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "revisions": {
+      "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+      "plausible": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+      "LeanSearchClient": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+      "importGraph": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+      "proofwidgets": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1",
+      "aesop": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+      "Qq": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+      "batteries": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+      "Cli": "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+    }
+  },
+  "evidence": "05_formalization/evidence/result.json",
+  "coverage_sha256": "7975342c36ad6c978c3b03d9827c3ad3122f92eb1401e7ed112b659378114d0e",
+  "numbered_results": 12,
+  "examples": 2,
+  "revision": "Preprint 1.0, exact piece count and two-sided entropy estimate",
+  "root_imports": 681,
+  "doi": "10.5281/zenodo.25878152",
+  "tag": "paper-e-v1.0"
+}

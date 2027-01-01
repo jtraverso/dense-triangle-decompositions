@@ -12,3 +12,6 @@ __pycache__/
 !preprints/DEMAND/05_formalization/evidence/PaperD.log
 !preprints/DEMAND/05_formalization/evidence/build.log
 *.out
+
+!preprints/CUT/02_validation/**/*.log
+!preprints/CUT/05_formalization/evidence/**/*.log

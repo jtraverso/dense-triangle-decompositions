@@ -11,6 +11,8 @@ Los artículos A y B están formalizados en Lean 4 en una sola entrada del regis
 
 [Paper D · Lean companion / Suplemento en Lean](preprints/DEMAND/05_formalization)
 
+[Paper E · Lean companion / Suplemento en Lean](preprints/CUT/05_formalization)
+
 Registered source for A and B: [jtraverso/dense-triangle-decompositions @ 36942fd](https://github.com/jtraverso/dense-triangle-decompositions/tree/36942fd1f3366864f66ad5a627b218ca8dfd3139).
 
 This file was added after the v1.0 edition and is not listed in `manifest_sha256.txt`; it is not part of the frozen edition, and `scripts/verify_release.py` is unaffected.

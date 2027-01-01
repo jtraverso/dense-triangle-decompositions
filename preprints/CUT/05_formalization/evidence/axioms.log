@@ -1,0 +1,169 @@
+PaperE.enumeration :
+  ∃ γ₀,
+    0 < γ₀ ∧
+      ∀ (γ : ℝ),
+        0 < γ →
+          γ ≤ γ₀ →
+            ∃ σ,
+              0 < σ ∧
+                ∀ (s : ℝ),
+                  0 < s →
+                    s < 1 / 24 →
+                      ∃ K,
+                        0 < K ∧
+                          ∃ N,
+                            ∀ (n : ℕ) (C : DLP.Complex (Fin n)) {d₁ d₂ : ℝ},
+                              N ≤ n →
+                                C.Dense d₁ d₂ →
+                                  0 ≤ d₁ →
+                                    0 ≤ d₂ →
+                                      d₁ ≤ 1 / 4 + σ →
+                                        d₂ ≤ σ →
+                                          DLP.PaperD.Below.cutBound C γ →
+                                            ∃ x,
+                                              (∀ (T : DLP.ComplexIncidence.Face C), 0 < x T) ∧
+                                                (∀ (e : DLP.R10.UnorderedEdge C),
+                                                    ∑ T, DLP.R10.unorderedMatrix C e T * x T = 1) ∧
+                                                  (∀ (y : DLP.ComplexIncidence.Face C → ℝ),
+                                                      (∀ (T : DLP.ComplexIncidence.Face C), 0 ≤ y T) →
+                                                        (∀ (e : DLP.R10.UnorderedEdge C),
+                                                            ∑ T, DLP.R10.unorderedMatrix C e T * y T = 1) →
+                                                          ∑ T, (y T).negMulLog ≤ ∑ T, (x T).negMulLog) ∧
+                                                    have S := ∑ T, (x T).negMulLog;
+                                                    have m := ↑C.graph.edgeFinset.card;
+                                                    ↑(DLP.R10.exactDesigns C).card ≤
+                                                        Real.exp (S - 2 / 3 * m + K * C.order ^ (3 / 2)) ∧
+                                                      (DLP.PaperD.Div3
+                                                          (TypedTriangle.edges (DLP.TypedEncoding.host C)) →
+                                                        (DLP.R10.exactDesigns C).Nonempty ∧
+                                                          |Real.log ↑(DLP.R10.exactDesigns C).card - (S - 2 / 3 * m)| ≤
+                                                            K * C.order ^ (2 - s))
+PaperE.divisible_count :
+  ∃ ρ₀,
+    0 < ρ₀ ∧
+      ∀ (ρ : ℝ),
+        0 < ρ →
+          ρ ≤ ρ₀ →
+            ∃ ξ η,
+              0 < ξ ∧
+                0 < η ∧
+                  ∀ (s : ℝ),
+                    0 < s →
+                      s < 1 / 24 →
+                        ∃ K,
+                          0 < K ∧
+                            ∃ N,
+                              ∀ (n : ℕ) (C : DLP.Complex (Fin n)),
+                                N ≤ n →
+                                  (∀ (u : Fin n), (3 / 4 - ξ) * C.order ≤ C.degree u) →
+                                    (∀ (S : Finset (Fin n)),
+                                        ↑(NashWilliams18.cutSize C.graph S) ≤ (1 - ρ) * C.order ^ 2 / 4) →
+                                      (∀ (u v : Fin n), C.graph.Adj u v → ↑(C.missing u v).card ≤ η * C.order) →
+                                        DLP.PaperD.Div3 (TypedTriangle.edges (DLP.TypedEncoding.host C)) →
+                                          ∃ x,
+                                            (∀ (T : DLP.ComplexIncidence.Face C), 0 < x T) ∧
+                                              (∀ (e : DLP.R10.UnorderedEdge C),
+                                                  ∑ T, DLP.R10.unorderedMatrix C e T * x T = 1) ∧
+                                                (∀ (y : DLP.ComplexIncidence.Face C → ℝ),
+                                                    (∀ (T : DLP.ComplexIncidence.Face C), 0 ≤ y T) →
+                                                      (∀ (e : DLP.R10.UnorderedEdge C),
+                                                          ∑ T, DLP.R10.unorderedMatrix C e T * y T = 1) →
+                                                        ∑ T, (y T).negMulLog ≤ ∑ T, (x T).negMulLog) ∧
+                                                  (DLP.R10.exactDesigns C).Nonempty ∧
+                                                    |Real.log ↑(DLP.R10.exactDesigns C).card -
+                                                          (∑ T, (x T).negMulLog - 2 / 3 * ↑C.graph.edgeFinset.card)| ≤
+                                                      K * C.order ^ (2 - s)
+PaperE.installation : ∃ γ₁, 0 < γ₁ ∧ ∀ (γ : ℝ), 0 < γ → γ ≤ γ₁ → ∃ τ, 0 < τ ∧ DLP.PaperD.Below.CutInstall γ τ
+PaperE.upper_bound (σ : ℝ) (hσ : 0 < σ) (hσ₁ : σ ≤ 1 / 4096) :
+  ∃ K,
+    0 < K ∧
+      ∀ {V : Type} [inst : Fintype V] (C : DLP.Complex V) {d₁ d₂ : ℝ},
+        0 < Fintype.card V →
+          C.Dense d₁ d₂ →
+            0 ≤ d₁ →
+              0 ≤ d₂ →
+                d₁ + d₂ ≤ 9 / 32 →
+                  DLP.PaperD.Below.Quality C σ →
+                    ∃ x,
+                      (∀ (T : DLP.ComplexIncidence.Face C), 0 < x T) ∧
+                        (∀ (e : DLP.R10.UnorderedEdge C), ∑ T, DLP.R10.unorderedMatrix C e T * x T = 1) ∧
+                          (∀ (y : DLP.ComplexIncidence.Face C → ℝ),
+                              (∀ (T : DLP.ComplexIncidence.Face C), 0 ≤ y T) →
+                                (∀ (e : DLP.R10.UnorderedEdge C), ∑ T, DLP.R10.unorderedMatrix C e T * y T = 1) →
+                                  ∑ T, (y T).negMulLog ≤ ∑ T, (x T).negMulLog) ∧
+                            ↑(DLP.R10.exactDesigns C).card ≤
+                              Real.exp (∑ T, (x T).negMulLog - 2 / 3 * ↑C.graph.edgeFinset.card + K * C.order ^ (3 / 2))
+'DLP.PaperD.Below.restrict_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cut_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cut_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cut_sparse_deletion_normalized_entropy_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DLP.PaperD.Below.enumeration_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Slots.matched_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.retained_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.close_implies_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.enlarged_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.enlarged_nonextremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.clean_configuration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.enumeration_from_install' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.robust_configs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.private_configs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.usable_of_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Hinge.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.permitted_hinges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.physical_hinges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Rooted.root_absorber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Rooted.apex_and_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Rooted.certificate_absorber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.retained_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.absorb_in_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.piece_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cycle_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.Round11.route_refined_catalogue_edges_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.route_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cut_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.install_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cut_installation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.enumeration_below_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.candidate_II' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NashWilliams18.theorem_2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NashWilliams18.lemma_14_4_configs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.regular_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.certificate_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.cut_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.Round11.ordinary_refined_catalogue_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefinedAbsorption.Original2024.theorem_1_7_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.divisible_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.installation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.replacement_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.signed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lattice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.proposition_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.proposition_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.corollary_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.five_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.five_parts_deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.five_parts_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.five_parts_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.physical_hinges_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Rooted.apex_and_move_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Rooted.root_absorber_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.Rooted.certificate_absorber_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DLP.PaperD.Below.piece_supply_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.piece_edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.piece_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperE.lemma_5_3_count' depends on axioms: [propext, Classical.choice, Quot.sound]

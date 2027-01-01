@@ -1,0 +1,97 @@
+[
+  {
+    "name": "PaperE.theorem_1_1",
+    "line": 235,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.proposition_1_2",
+    "line": 296,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_2_1",
+    "line": 332,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_3_1",
+    "line": 367,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_3_2",
+    "line": 396,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_4_1",
+    "line": 471,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.proposition_5_1",
+    "line": 514,
+    "kind": "alias"
+  },
+  {
+    "name": "PaperE.lemma_5_2",
+    "line": 518,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_5_3",
+    "line": 550,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.corollary_5_4",
+    "line": 577,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_8_1",
+    "line": 632,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_9_1",
+    "line": 691,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.five_parts",
+    "line": 1248,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.five_parts_deleted",
+    "line": 1320,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.five_parts_orders",
+    "line": 1383,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.five_parts_count",
+    "line": 1484,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.piece_edge_count",
+    "line": 1548,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.piece_difference",
+    "line": 1555,
+    "kind": "theorem"
+  },
+  {
+    "name": "PaperE.lemma_5_3_count",
+    "line": 1563,
+    "kind": "theorem"
+  }
+]

@@ -13,3 +13,7 @@ The GitHub tag `paper-c-v1.0-corrected` updates the AI disclosure in both langua
 [Paper D](preprints/DEMAND) ([alphaXiv](https://www.alphaxiv.org/abs/2612.fractional-triangle-decomposition-demands)) studies independent edge demands in the fractional problem. Two cut constructions give different sharp coefficients. Section 8 returns to the fractional entropy program of Paper B and evaluates the cost of a prescribed packing. The English and Spanish editions and the [Lean companion](preprints/DEMAND/05_formalization) are under DEMAND.
 
 The tag `paper-d-v1.0` identifies both editions of Paper D and the source package archived at [10.5281/zenodo.25852581](https://doi.org/10.5281/zenodo.25852581).
+
+[Paper E](preprints/CUT) returns to the enumeration problem of Paper B. A bound on every cut permits a small linear loss in the minimum degree below the Nash–Williams threshold. The hypotheses of D and E are incomparable, as the [five-part examples](preprints/CUT/02_validation/FIVE_PARTS.md) illustrate. The [Lean companion](preprints/CUT/05_formalization) includes a two-sided estimate for normalized entropy after sparse deletions.
+
+The tag [paper-e-v1.0](https://github.com/jtraverso/dense-triangle-decompositions/releases/tag/paper-e-v1.0) identifies both language editions and the complete source package. [DOI 10.5281/zenodo.25878152](https://doi.org/10.5281/zenodo.25878152).

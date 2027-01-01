@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1, every node/.style={font=\small}]
+\foreach \j/\len in {0/3,1/6,2/9,3/12}{
+  \begin{scope}[xshift=\j*3.32cm]
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (2.43,0);
+    \coordinate (C) at (1.215,2.10);
+    \foreach \u/\v/\k in {A/B/1,B/C/2,C/A/3}{
+      \ifnum\j<\k
+        \draw[dashed,thick] (\u)--(\v);
+      \else
+        \draw[thick] (\u)--(\v)
+          node[pos=.25,draw,circle,fill=white,inner sep=1.65pt] {}
+          node[pos=.50,draw,circle,fill=white,inner sep=1.65pt] {}
+          node[pos=.75,draw,circle,fill=white,inner sep=1.65pt] {};
+      \fi
+    }
+    \foreach \v in {A,B,C} \fill (\v) circle (2.1pt);
+    \node at (1.215,-.41) {$\len$};
+  \end{scope}
+}
+\end{tikzpicture}

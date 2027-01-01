@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.99, every node/.style={font=\small}]
+\coordinate (a) at (0,0);
+\coordinate (b) at (4.2,0);
+\coordinate (c) at (2.1,2.95);
+\coordinate (x) at (2.1,-.66);
+\coordinate (y) at (.42,1.85);
+\coordinate (z) at (3.78,1.85);
+\draw[dashed,gray,thick] (a)--(b)--(c)--cycle;
+\draw[very thick] (a)--(x)--(b)--(z)--(c)--(y)--cycle;
+\foreach \p/\pos/\lab in {a/left/a,b/right/b,c/above/c,x/below/x,y/left/y,z/right/z'}
+  {\fill (\p) circle (1.7pt) node[\pos] {$\lab$};}
+\end{tikzpicture}

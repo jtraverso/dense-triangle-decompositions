@@ -1,0 +1,2930 @@
+[
+  [
+    "DLP.R10.pair_sum_reconstruct",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.link_density_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.demand_radius_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.demand_cap_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.incidence_pairing",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.paired_cover_repair",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exists_edge_potential",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exists_entropy_maximizer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "LatinonEntropy.correction_cost_unit_margins",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "LatinonEntropy.finite_gibbs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "LatinonEntropy.block_entropy_le_uniform",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.priority_below_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.priority_alternative_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.upper_entropy_integral_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.upper_entropy_integral_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.relative_drift_cancellation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.relative_drift_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.discrete_gronwall",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.sum_inverse_remaining_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.relative_gronwall_horizon",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.robust_slice_double_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.robust_slice_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.opposite_edge_identity",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round15.even_lattice_expansion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.pair_gadget_identity",
+    "propext"
+  ],
+  [
+    "DLP.Round15.pair_template_partition",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.pair_template_swap",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.carry_cast",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round15.carry_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.parity_cell",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round15.certificate_budgets",
+    "propext"
+  ],
+  [
+    "DLP.Round15.density_margins",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.published_region_slack",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.card_le_two_of_generators",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.sum_triangle_anchor_counts",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.triangle_supply_of_anchors",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.cubic_supply_of_anchor_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.parity_expansion_of_fundamental_cycles",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.four_cycle_cone",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round15.five_cycle_fill",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.R10.entropy_maximizer_pos",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.entropy_maximizer_unique",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.generalizedKL_nonneg",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.generalizedKL_three_point",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.generalizedKL_le_constant_reference",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exists_bounded_signed_repair",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.depth_two_even_selection_empty",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.depth_two_parent_edge_injective",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round15.depth_two_even_edges_empty",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.extend_parity_to_modFour",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.normalized_mass_and_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.integral_priority_sections",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.priority_ae_injective",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.priorityKey_le_iff",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.priorityKey_injective",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.conditional_priority_log_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "LatinonEntropy.weighted_log_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.upper_priority_scalar_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.relative_expected_absolute_increment",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.contractive_monitor_error",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.counting_exponent_window",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.exists_short_parent_cycle",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.entropy_maximizer_gibbs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.negative_log_le_kl",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.global_absolute_log_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.potential_l1_of_bounded_repair",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.gibbs_entropy_difference",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.entropy_le_iff_KL_le_on_fiber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.generalizedKL_le_sq_div",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sq_sqrt_sub_le_generalizedKL",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sq_sub_le_four_mul_generalizedKL",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.parityIncidence_parent_kernel",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Diffuse.exists_diffuse_cover_32",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Diffuse.exists_diffuse_cover_864",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "LatinonEntropy.weighted_chain_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.averaged_priority_log_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.linear_live_load_loss",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.live_load_loss_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.existsUnique_gibbs_entropy_maximizer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.normalized_gibbs_potential",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.global_gibbs_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.generalizedKL_le_of_potential_shift",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.local_absolute_log_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.squared_optimizer_change_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.normalized_gibbs_entropy_difference",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.binaryObstructionSignature_kernel",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.binary_compatibility_of_two_saturation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.RawReference.relative_lower_tail",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.RawReference.relative_upper_tail",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.RawReference.count_tail_relative",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.RawReference.pool_tail_relative",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.RawReference.size_upper_tail_relative",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.dense_link_inversion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.potential_le_log_four_of_endpoint_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.live_loss_in_relative_coordinates",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_weighted_relative_drift",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.surviving_load_after_choice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozen_relative_increment_after_choice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sparse_deletion_geometry",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.partner_row_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.host_robust_slice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.common_four_card_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.incident_edge_placements",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.pairWitnesses_swap_roots",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.host_pair_witness_slice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.six_smul_mem_arithmeticEdgeLattice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.host_arithmetic_modFour_character",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Imported.NashWilliams.Freedman.freedman_two_sided",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.sample_reserve_patterns",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.sum_live_row_loads",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.live_mass_normalization",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.abs_mean_live_deviation_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.fresh_cone_apex",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.four_cycle_ordinary_fill",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.five_cycle_ordinary_fill",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.ordered_partner_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_layer_slices",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.adaptiveState_conditional",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.compensatedScore_martingale",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.cappedExposure_martingale",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.freedman_at_prefix",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.freedman_all_rows_prefixes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.Applications.Octahedron.mode_cover",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.Applications.Octahedron.mode_pairwise",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.Applications.Octahedron.core_avoids",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "TypedTriangle.Applications.Octahedron.core_support",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.absorb_pair_via_partner",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.pair_gadgets_transform",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.absorb_pair_via_transformer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.integral_completion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.fresh_switch_subdivision",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.absorbableLayer_step",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.absorbableLayer_subset_cliques",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.robustPair_symm",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.robust_partner_row_mem",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_layer_partner_supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.robust_partner_row_common",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.shared_forbidden_partner_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.embed_ordinary_four_layer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.fresh_four_edge_path",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.IntegralAudit.bankCarry_prefix",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.IntegralAudit.bankCarry_end",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.IntegralAudit.bank_request_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.IntegralAudit.bank_chain_load",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.IntegralAudit.bank_load_for_catalogue_selection",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.activate_catalogue_with_bank",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.farkas_iff",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.perturb",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.farkas_untied_iff",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Robust.cover_of_downward_negative_margin",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.exists_downward_fractional_weights",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.live_row_weighted_averages",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.live_cover_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_weighted_drift_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_relative_jump_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_expected_load_loss_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_expected_absolute_jump_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.prefix_transition_log_weight",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.weighted_local_lemma",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyKernel_isPMF",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyKernel_active",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyStep_active",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyStep_preserves_live",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.compensatedScore_increment",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.compensatedScore_step_bounds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.choose_d1_common_partner",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.choose_linear_slice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_layer_two_cubic_supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.fresh_hard_layer_two",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.activate_hard_catalogue_with_bank",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.theorem_1_4_domain",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.corollary_1_5_finite",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.corollary_1_5_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.corollary_1_5",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Diffuse.exists_diffuse_cover_at",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.exists_diffuse_fractional_weights_14",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_214",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_180",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.IntegralAudit.bank_interface_partition",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.product_local_expectations",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.weighted_local_events",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRun_live",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRun_running",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRun_conditional",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRow_martingale",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.twelve_cycle_edges_injective",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round11.bouquet_edges_injective",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round11.bouquet_triangle_disjoint",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.bouquet_triangle_cover",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.incident_edge_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.doubled_edge_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.base_edge_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.even_lattice_mem",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.depth_two_parent_map",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.stsBound_one",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.fractionalSTSThreshold_tendsto",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.corollary_1_5_limit",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.corollary_1_6_of_lee",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Tripartite.proposition_4_2",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Tripartite.edgeSum_equitable",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.bounded_demand_of_density",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.signed_repair_of_density",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.exists_diffuse_fractional_weights_downward",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_137",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_116",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_115",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.triangle_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.edge_injective",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.mode_cover",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.mode_disjoint",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.pair_gadget_placement",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.pair_gadget_placement_explicit",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.reserve_conflict_cases",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.cover_conditional_conflicts",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.two_coordinate_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.incident_probability_of_conditional",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.pair_conflict_free_choice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.stsBound_iff_shadow",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.fractionalSTSThreshold_eq_shadow",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyKernel_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyStep_relative_increment",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyStep_bounds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRun_of_relative_guard",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.protectEdges_degree_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.protectEdges_disjoint",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.choose_pair_witness_avoiding",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.physical_pair_gadget_of_witness",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.physical_pair_gadget_of_witness_explicit",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.pair_gadget_avoiding",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.pair_gadget_avoiding_explicit",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.choose_d2_anchor_connectors",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.embed_ordinary_transformer_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_cycle_transformer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_cycle_transformer_support",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.coefficientL1_add_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.coefficientL1_sub_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.coefficientL1_smul",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.coefficientL1_sum_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.triangleList_incidence",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.triangleList_coefficient_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.triangleList_mem_coefficients",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.cycle_indicator_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.nonParent_cycle_walk",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.nonParent_cycle_vector",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.host_parity_expansion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.dense_host_integral_parity_expansion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.supported_even_expansion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.fixed_supported_even_expansion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.supported_even_lattice_mem",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_110",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_96",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.reserve_cover_lll",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRow_centered_bounds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.select_sparse_reserve",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.select_host_reserve",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.fractional_sts_right_limit_bounds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.active_resource_increment",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.sum_weighted_monitor_incidence",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.active_resource_drift",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.resource_monitor_step_bounds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyStep_drift_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.embed_ordinary_bouquet",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.signed_edge_occurrence_pairing",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.d2_choose_d1_partner",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_choose_previous_partner",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.choose_robust_neighbour",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_robust_neighbour",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_robust_neighbour_vertices",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.even_lattice_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.fixed_even_lattice_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.protected_absorber_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.absorber_auxiliary_cap",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.catalogue_vertex_root_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.protected_routes_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.route_auxiliary_cap",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.TypedHost.exists_diffuseSeed_96_finite",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Optimized.exists_diffuse_fractional_weights",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.active_resource_relative_drift",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRun_free_subset",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRun_drift_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedyRows_prefix_tail",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.eventually_polynomial_exp_rpow_lt",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.eventually_power_host_reserve",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "FractionalTripartite.DirectedTriangles.circulation_decomposition",
+    "propext,\n Classical.choice,\n Quot.sound"
+  ],
+  [
+    "DLP.Published.fractionalSTSThreshold_ge_two_thirds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.fractional_of_local",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.fractional_of_region",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.region_in_domain",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.fractional_of_essential",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.sts_upper",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.fractional_threshold_eq",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.actual_shadow_eq",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.threshold_tendsto",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.fractional_sts_eq",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "FractionalTripartite.DirectedTriangles.weighted_dual",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_local",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_mixed",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.clipped_margin",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_of_clipping",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_region",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_clipped_region",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_parametric",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.robust_at_twelve_percent",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_twelve_cycle_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_catalogue_cycle_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_catalogue_cycle_absorber_support",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.supported_even_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.fixed_supported_even_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.capped_four_edge_routes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_bounded_piece_family",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_load",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_signed_repair",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_gibbs_optimum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.four_links_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.exists_common_link_outside",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.diffuse_complete",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.bounded_box",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.diffuse_split",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.split_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.LiuBridge.diffuse_box",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.host_weighted_reveal_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.alternative_owner_edges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.host_active_reference_score",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.physical_reserve_cover_lll",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.physical_reserve_cover_of_apices",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.resource_monitor_run_step",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_live_triangle_system",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.relativeScale_schedule",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedy_relative_envelope",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.d1_shared_anchor_transformer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.layer_single_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.short_cycle_ordinary_fill",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.short_cycle_even_residual",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.catalogue_conflicts_symmetric",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.catalogue_route_exclusions",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.catalogue_size_from_refinement",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.protected_catalogue_routes_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.catalogue_route_capacity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.route_refined_catalogue_edges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_column_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_row_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_row_sum_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.host_global_gibbs_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exists_host_gibbs_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_star_KL",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unordered_repair_scaled",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.repair_diffuse_load_defect",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.exists_common_links_list",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.embed_rooted_order",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_cycle_absorber_family",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_catalogue_absorber_avoiding",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.outsideFaces_link_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.outsideFaces_decomposition",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.descending_mass_log_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.quadratic_mass_log_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedy_good_load_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.sum_inverse_square_remaining",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.sum_inverse_cube_remaining",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.relative_drift_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.scaled_centered_jump_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.power_counting_horizon",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.eventually_power_cover_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.protected_three_transformers",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.d2_anchored_transport",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physicalLink_neighborFinset_map",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physicalLink_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_link_inversion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.host_priority_tests",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exact_cover_gibbs_score",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.partial_cover_gibbs_score",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.running_prefix_of_terminal",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.resource_degree_tracking",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physicalVertexStar_card_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_triangle_star_card",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.embed_layer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.short_cycle_correction_zero_off_host",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.cliqueList_zero_off_host",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.short_cycle_corrected_mem",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_global_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_local_comparison",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.place_catalogue_absorber_family",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.expand_catalogue_partition",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.expand_catalogue_refinement",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.physical_route_ownership",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.expanded_residual_edges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.inducedComplex_link",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.inducedComplex_link_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.inducedComplex_decomposition",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.quadratic_mass_rounding",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.quadratic_good_load_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.eventually_power_gronwall_guard",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.eventually_power_log_error",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_subdivision_family",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_subdivision_boundaries",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.d2_pair_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.expected_host_active_log",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.runningGreedy_choice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.runningGreedy_prefix_packing",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.runningGreedy_quadratic_mass_deviations",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_degree_prefix_tail",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.fixed_ordinary_arithmetic_remainder",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.ordinary_arithmetic_remainder",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.ordinary_arithmetic_mem",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.short_cycle_signed_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.routed_catalogue_on_off",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.routed_catalogue_fixed_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sum_physical_link",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.face_potential_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_potential_le_of_star_bounds",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.embed_transformer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.embed_transformer_with_stock",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.mode_decomposition",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_soft_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_hard_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_bank_interfaces",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_bank_pairs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.host_log_count_upper",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_greedy_prefix_gibbs_score",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.adaptive_prefix_cylinder",
+    "propext, Quot.sound"
+  ],
+  [
+    "DLP.Round8.adaptive_ordered_prefix_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.runningGreedy_ordered_prefix_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_residual_degree_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switchRouteEdges_reverse",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_expanded_twelve_cycle",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.layer_four_mem_permitted_lattice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_two_common_lattice_class",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.twice_ordinary_arithmetic_mem_permitted",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.ordinary_arithmetic_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.fixed_ordinary_arithmetic_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_reference_log",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_reference_le_four",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_face_vertices",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.starOpposite_spec",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_opposite_absolute_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.incident_face_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_mass_pairing",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.normalized_star_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_card_le_normalized_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.frozenGreedy_prefix_image",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.runningGreedy_prefix_order",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.deletion_load_defect",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.is_transformer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.core_avoids",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.Transformer.absorb_decomposable_boundary",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.triangle_route_mask_length",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.expanded_catalogue_cycle",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_cell_mode",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_cell_mode_bits",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.root_load_from_edge_multiplicity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.disjoint_root_load_from_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.runningGreedy_quadratic_log_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.readback_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.greedy_readback_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.quadratic_physical_good_history_probability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_cycle_of_assigned_routes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_routes_disjoint",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.permitted_lattice_le_ordinary",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.ordinary_triangle_classification",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.lattice_index_le_two",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.quotient_class_zero_or_generator",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.host_short_odd_relation_or_character",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round15.clique_vector_arithmetic",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_physical_mode",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.incident_sum_neighbors",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.incident_indicator_sum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sum_incident_potential_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.restrict_gibbs_potential",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_squared_optimizer_change_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sparse_deletion_repaired_seed",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.absorb_chain4",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.successive_edges_disjoint",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_cell_mode_ordered",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.eventually_power_freedman_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.power_freedman_exponent_gaps",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.gibbs_initial_relative_zero",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_routed_sides",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switchWedge_route_disjoint",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_subdivision_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_subdivision_modes_reverse",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.protectEdges_edgeFinset_eq",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.protectEdges_protectEdges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.protected_incidence_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.disjoint_root_load_in_protected_graph",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.star_reference_negative_log_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_greedy_prefix_entropy_law",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.deletion_zero_extension_load",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_zero_extension_load",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.zero_extension_KL_split",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.deletion_normalized_entropy_difference",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sparse_deletion_squared_optimizer_change",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.lattice_index_modFour_character",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.ordinary_span_iff_arithmetic",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_mode_from_installed_pairs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.gibbs_completion_count_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.physical_history_scalar_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.occurrence_subdivision_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.occurrence_subdivision_on_support",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_local_log_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.incident_average_le_log_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.deleted_edge_rows_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.deleted_face_mass_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hardTriangleParity_unit",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_odd_switch_relation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_requests_subset_terminal_slots",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_pair_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_pair_vertex_budget",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_prefix_readback",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.quadratic_count_factorial",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.completion_log_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.gibbs_completion_log_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.eventually_history_power_growth",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.history_exponent_margins",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round8.eventually_physical_history_power_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_interfaces_in_fresh_slots",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_dummy_in_fresh_slots",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_bank_fresh_roots",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_indexed_bank_pairs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_gibbs_uniform",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_deletion_entropy_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.signedOccurrenceMatching_edge",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.signedOccurrenceCounts",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.uniform_modes_of_installed_bank",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.catalogue_cap_parameters",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.complete_prefix_with_reserve",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.eventually_gibbs_good_histories",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.completion_error_at_power_horizon",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exists_diffuse_gibbs_optimizer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exists_diffuse_gibbs_optimizer_with_potential_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.occurrenceSlots_edge",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_signed_occurrence_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.matched_route_parity_cancels",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.switch_local_or_global_odd",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_terminal_slot_cases",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.bank_fresh_slots_split",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_bank_roots_after_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.uniform_modes_of_protected_bank_pairs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.compatible_leftover_of_paid_reserve",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.complete_compatible_prefix",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.sparse_deletion_normalized_entropy_stability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.route_signed_ordinary_relation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.routed_catalogue_triangle",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_bank_after_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_prefix_of_running_greedy",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.complete_running_greedy_with_readback",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.unit_load_face_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.transfer_counting_entropy",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.signed_global_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.exactDesigns_card_edge_images",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_gibbs_design_log_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_odd_physical_switch",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.install_ordinary_refined_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.install_sparse_ordinary_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.physical_gibbs_count_upper",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.eventually_gibbs_reserve_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.select_switch_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.compatible_residual_hard_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.mixed_seed",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.mixed_physical_gibbs_uniform",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.mixed_optimum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.mixed_count_upper",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_catalogue_card_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.hard_catalogue_numbering",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.number_hard_selector",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.place_catalogue_in_protected_graph",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.mixed_catalogue_reserve_modes",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.installed_reserve_of_fixed_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.restrictGraph_link_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.near_complete_cover_packing",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Published.Lee.delete_reserve_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.reserve_deletion_geometry",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round16.dense_after_reserve_deletion",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.skeleton_edge_loss",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.R10.dense_host_quadratic_mass",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_refined_catalogue_complete",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.eventually_ordinary_refined_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.refined_reserve_input",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.refined_catalogue_physical",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.compatible_residual_divisible",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_omni_on_dlp_skeleton",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.fixed_catalogue_parity_of_index_two",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.fixed_catalogue_parity_with_switch",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.installed_reserve_of_soft_catalogue",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.eventually_ordinary_placement_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.choose_protected_catalogue_switch",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.fix_ordinary_catalogue_parity",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.refined_catalogue_root_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.physical_reserve_from_refined_selector",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.physical_reserve_at_routing_scale",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.eventually_power_ordinary_placement_budgets",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round14.power_physical_reserve_supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.paperB_uniform_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.pd_sparse_deletion_normalized_entropy_stability",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.power_sample",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.div_remove",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.complete_divisible_prefix",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.divisible_power_lower",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.sampled_installation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.lower_of_install",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.uniform_upper",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.enumeration_of_install",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Models.octahedron",
+    ""
+  ],
+  [
+    "DLP.PaperD.Models.hinge_one",
+    ""
+  ],
+  [
+    "DLP.PaperD.Models.hinge_two",
+    ""
+  ],
+  [
+    "DLP.PaperD.Models.local_slack",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Models.fourth_vertex",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.power_sample_below",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.demand_box",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.below_physical_gibbs_uniform",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "NashWilliams18.theorem_2_6",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "NashWilliams18.lemma_14_4_configs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.regular_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.certificate_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.last_row",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.permitted_pair",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.permitted_single",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.install_permitted",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.route_sparse",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.ordinary_divisible",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.transfer",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.install",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.enumeration",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.restrict_regular",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_box",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_optimum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_sparse_deletion_normalized_entropy_stability",
+    "propext,\n Classical.choice,\n Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Slots.matched_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.retained_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.close_implies_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enlarged_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enlarged_nonextremal",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.clean_configuration",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_from_install",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.robust_configs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.private_configs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.usable_of_cfg",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Hinge.single",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.permitted_hinges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.physical_hinges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.root_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.apex_and_move",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.root_absorber_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.certificate_absorber_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.certificate_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.retained_geometry",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.absorb_in_slice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.piece_supply_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.piece_supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.simultaneous",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cycle_piece",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.route_refined_catalogue_edges_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.route_sparse",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_divisible",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.install_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_installation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_below_three_quarters",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.candidate_II",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_below_three_quarters",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_installation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.restrict_regular",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_box",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_optimum",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_sparse_deletion_normalized_entropy_stability",
+    "propext,\n Classical.choice,\n Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Slots.matched_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.retained_certificate",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.close_implies_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enlarged_degree",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enlarged_nonextremal",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.clean_configuration",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_from_install",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.robust_configs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.private_configs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.usable_of_cfg",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Hinge.single",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.permitted_hinges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.physical_hinges",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.root_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.apex_and_move",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.certificate_absorber",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.retained_geometry",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.absorb_in_slice",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.piece_supply",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.simultaneous",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cycle_piece",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.route_refined_catalogue_edges_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.route_sparse",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_divisible",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.install_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_installation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.enumeration_below_three_quarters",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.candidate_II",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "NashWilliams18.theorem_2_6",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "NashWilliams18.lemma_14_4_configs",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.regular_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.certificate_of_cut",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.cut_upper",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.Round11.ordinary_refined_catalogue_complete",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "RefinedAbsorption.Original2024.theorem_1_7_two_le",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.enumeration",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.divisible_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.installation",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.upper_bound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.replacement_eleven",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.signed_cost",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lattice_iff",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.theorem_1_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.proposition_1_2",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_2_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_3_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_3_2",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_4_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.proposition_5_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_5_2",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_5_3",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.corollary_5_4",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_8_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_9_1",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.five_parts",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.five_parts_deleted",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.five_parts_orders",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.five_parts_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.physical_hinges_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.apex_and_move_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.root_absorber_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.Rooted.certificate_absorber_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "DLP.PaperD.Below.piece_supply_exact",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.piece_edge_count",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.piece_difference",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  [
+    "PaperE.lemma_5_3_count",
+    "propext, Classical.choice, Quot.sound"
+  ]
+]

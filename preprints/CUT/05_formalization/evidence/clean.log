@@ -1,0 +1,11 @@
+20270101T184423 No project objects at start.
+20270101T184423 ['lean', '--version']
+20270101T184424 ['lake', '--version']
+20270101T184424 ['lake', '--fail-fast', 'build', '+Cut', '+RequestProject.TypedTriangle.SlotAbsorber', '+PublishedLeeInduced', '+R14ModFourIndex']
+20270101T201835 PASS base 678
+
+20270101T203702 ['lake', '--fail-fast', 'build', 'PaperE']
+20270101T204023 ['lake', '--no-build', 'build', 'PaperE']
+20270101T204038 ['lake', 'env', 'lean', 'PaperE.lean']
+20270101T204121 PASS root 682
+PASS exact count 20270101T204121

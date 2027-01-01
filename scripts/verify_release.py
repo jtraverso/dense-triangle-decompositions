@@ -95,7 +95,7 @@ def main():
     for path in original.keys() - wanted:
         require(digest((root/path).read_bytes())==original[path],path)
     print('PASS. Manifests, translated mathematics, cycle partitions, historical source identity and joint archive.')
-    for label, folder, stem in [('C','RIGIDITY','rigidity'), ('D','DEMAND','demand')]:
+    for label, folder, stem in [('C','RIGIDITY','rigidity'), ('D','DEMAND','demand'), ('E','CUT','cut')]:
         paper=root/'preprints'/folder
         require(paper.is_dir(),folder)
         subprocess.run([sys.executable, '-B', str(paper/'03_reproducibility/verify_release.py')], check=True)

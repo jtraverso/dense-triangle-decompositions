@@ -48,6 +48,21 @@
       "path": "preprints/DEMAND",
       "formalization": "preprints/DEMAND/05_formalization",
       "distribution": "archives/demand-preprint-1.0.zip"
+    },
+    {
+      "id": "CUT",
+      "title_es": "Conteo de descomposiciones en triángulos permitidos por debajo del umbral de Nash–Williams con una condición de corte",
+      "tag": "paper-e-v1.0",
+      "doi": "10.5281/zenodo.25878152",
+      "title": "Counting permitted triangle decompositions below the Nash–Williams threshold under a cut condition",
+      "edition": "1.0",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "path": "preprints/CUT",
+      "formalization": "preprints/CUT/05_formalization",
+      "distribution": "archives/cut-preprint-1.0.zip"
     }
   ],
   "shared_formalization": "preprints/INTEGRAL/05_formalization/dense-triangle-lean-v1.0.zip"
